@@ -1,0 +1,7 @@
+merhaba bu info.md dosyası senin projenin temelini oluşturacak 
+senden şuan istediğim şey proje dizinini iyice okuman.
+biz bu projede sürücü kursları için bir sistem yapıyoruz şuan tasarlayacağın şey bir kursiyer mobil uygulama olacak ama bunu uygularken öyle uygulaman lazım ki diğer sistemlee bağlayabilmem lazım yönetici web sistemine daha sonradan bağlanılacak ve ordan güncellemeler işlemler yapılacak ama o şuan değil ileriki aşamalarda yapılacak senden istediğim şey arayüz olarak bir mobil uygulama tasarlaman ve onu expo ile bir qr kod verecen bende kendi telefonumdan çalıştırabilmeliyim. sen arayüz kısmına odaklanacaksın şuanda.
+- sana verdiğim bu klasörün içerisindeki index html aslında geçen hafta hocaya gösterdiğim arayüzlerin nasıl olacağına dair yapılan bir web.
+- bu webin içerisinde bir telefon şeklinde telefonun içinde gerçek bir mobil uygulama gibi arayüzler var senden istediğim bu index sayfasında yaptığımız mobil telefon çerçevesindeki arayüzü alıp gerçekten bir mobil uygulamaya çevirmen dediğim gibi backend kısmılarına bakma şuan mobil telefonda çalışan arayüz istiyorum.
+- kesinlikle dikkat etmen gereken verdiğim index html dosyasındaki mobil çerçevede çalışan arayüzün aynısını telefondan yapman renklerden tutu logolaradan yazılardan herşeyi mobil uygulamada vereceksin.
+- mobil uygulamayı kullanırken react native kullan.

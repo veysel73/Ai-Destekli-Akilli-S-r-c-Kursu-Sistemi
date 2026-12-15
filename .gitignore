@@ -1,0 +1,32 @@
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Expo / React Native
+.expo/
+web-build/
+
+# Ortam değişkenleri ve gizli bilgiler
+.env
+.env.*
+!.env.example
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# Editör dosyaları
+.vscode/
+.idea/
+# Generated build files
+**/build/
+**/dist/
+
+# Nested Expo files
+**/.expo/
+
+# Large generated APK
+hocaMobilEkran/Rota_Egitmen_Uygulamasi.apk

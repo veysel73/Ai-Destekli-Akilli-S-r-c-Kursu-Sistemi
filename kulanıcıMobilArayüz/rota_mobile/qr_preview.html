@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Rota Mobil — Expo Go QR Kod</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #fafbf9;
+      color: #17231f;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      border: 1px solid #ebefeb;
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 12px 40px rgba(23, 35, 31, 0.08);
+      max-width: 420px;
+      text-align: center;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 24px;
+      font-weight: 800;
+      color: #17231f;
+      margin-bottom: 12px;
+    }
+    .mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: #1f775b;
+      color: white;
+      display: grid;
+      place-items: center;
+      font-size: 16px;
+      font-weight: 800;
+    }
+    h1 {
+      font-size: 22px;
+      margin: 0 0 8px 0;
+      color: #17231f;
+    }
+    p {
+      font-size: 13px;
+      color: #84908b;
+      margin: 0 0 20px 0;
+      line-height: 1.5;
+    }
+    .qr-box {
+      background: #ffffff;
+      padding: 16px;
+      border-radius: 18px;
+      border: 2px dashed #1f775b;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+    .qr-box img {
+      display: block;
+      width: 240px;
+      height: 240px;
+    }
+    .url-box {
+      background: #eaf4ee;
+      color: #1f775b;
+      font-family: monospace;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 10px 14px;
+      border-radius: 10px;
+      word-break: break-all;
+      margin-bottom: 16px;
+    }
+    .steps {
+      text-align: left;
+      background: #f7faf7;
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-size: 12px;
+      color: #536058;
+      line-height: 1.6;
+    }
+    .steps ol {
+      margin: 0;
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">
+      <div class="mark">r↗</div>
+      rota
+    </div>
+    <h1>Telefonda Canlı Çalıştır</h1>
+    <p>Aşağıdaki QR kodu Expo Go uygulaması ile taratarak Rota kursiyer mobil arayüzünü anında telefonunuzda açabilirsiniz.</p>
+
+    <div class="qr-box">
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=260x260&data=exp://10.136.139.211:8081" alt="Expo QR Code">
+    </div>
+
+    <div class="url-box">exp://10.136.139.211:8081</div>
+
+    <div class="steps">
+      <ol>
+        <li>Telefonunuzun ve bilgisayarınızın aynı Wi-Fi ağına bağlı olduğundan emin olun.</li>
+        <li><strong>Android:</strong> Expo Go uygulamasını açıp "Scan QR code" butonuna basın.</li>
+        <li><strong>iOS:</strong> Kamera uygulamasını açıp QR kodu kameraya tutun veya Expo Go'dan linki açın.</li>
+      </ol>
+    </div>
+  </div>
+</body>
+</html>
+

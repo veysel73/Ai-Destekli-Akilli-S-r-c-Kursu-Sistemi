@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f7fb" />
+  <title>Rota Eğitmen — Mobil Uygulama Önizlemesi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <section class="preview-copy">
+      <div class="brand"><span class="brand-mark">↗</span><span>rota<span class="brand-light">.sürücü</span></span></div>
+      <span class="eyebrow">EĞİTMEN MOBİL UYGULAMASI</span>
+      <h1>Her ders,<br><span>doğru yolda.</span></h1>
+      <p>Derslerini planla, kursiyerlerini takip et ve gününü tek bir yerden yönet.</p>
+      <div class="feature-list">
+        <div><i>✓</i><span>Takvim ve ders talepleri</span></div>
+        <div><i>✓</i><span>Kursiyer gelişim takibi</span></div>
+        <div><i>✓</i><span>Anlık mesajlar ve bildirimler</span></div>
+      </div>
+      <div class="preview-note"><span class="live-dot"></span> Web üzerinde mobil deneyim önizlemesi</div>
+    </section>
+
+    <section class="device-wrap" aria-label="Eğitmen uygulaması mobil önizlemesi">
+      <div class="phone">
+        <div class="side-button side-left"></div><div class="side-button side-right"></div>
+        <div class="screen">
+          <div class="statusbar"><span>9:41</span><span class="dynamic-island"></span><span>◔ &nbsp; ▰</span></div>
+          <div class="app-scroll" id="appScroll">
+            <header class="app-header"><div class="brand small"><span class="brand-mark">↗</span><span>rota<span class="brand-light">.sürücü</span></span></div><button class="icon-button notification-button" aria-label="Bildirimler" data-page="notifications">♧<b></b></button></header>
+            <div id="view"></div>
+          </div>
+          <nav class="bottom-nav" aria-label="Ana menü">
+            <button class="nav-item active" data-page="home"><span>⌂</span><small>Ana sayfa</small></button>
+            <button class="nav-item" data-page="calendar"><span>▦</span><small>Takvimim</small></button>
+            <button class="nav-item nav-center" data-page="requests"><span>＋</span><small>Talepler</small><b>2</b></button>
+            <button class="nav-item" data-page="students"><span>♙</span><small>Kursiyerler</small></button>
+            <button class="nav-item" data-page="messages"><span>▱</span><small>Mesajlar</small></button>
+          </nav>
+          <div class="home-indicator"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

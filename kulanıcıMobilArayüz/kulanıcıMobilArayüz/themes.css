@@ -1,0 +1,1008 @@
+/* Rota Theme System - Isolated additive layer */
+:root {
+  --t-stage-bg: radial-gradient(ellipse at 48% 46%, #e8f0e9 0, #f3f5f2 43%, #eff1ed 100%);
+  --t-bg: #fafbf9;
+  --t-surface: #ffffff;
+  --t-surface-2: #f0f4f0;
+  --t-surface-3: #f8faf8;
+  --t-border: #edf0ec;
+  --t-border-strong: #e4e9e4;
+  --t-ink: #17231f;
+  --t-muted: #84908b;
+  --t-accent: #1f775b;
+  --t-accent-dark: #14523f;
+  --t-accent-text: #1f775b;
+  --t-accent-soft: #eaf4ee;
+  --t-accent-soft-text: #276e50;
+  --t-accent-light-copy: #c4ddd0;
+  --t-accent-ring: #c6e7d4;
+  --t-accent-bar: #4c9473;
+  --t-lav-bg: #f0eefb;
+  --t-lav-text: #7569b8;
+  --t-peach-bg: #fff0e7;
+  --t-peach-text: #c97853;
+  --t-blue-bg: #eaf1ff;
+  --t-blue-text: #5681c6;
+  --t-rose-bg: #fbecef;
+  --t-rose-text: #bc6070;
+  --t-unread-bg: #f7faf7;
+  --t-unread-border: #dceae0;
+  --t-toast-bg: #1f3027;
+  --t-toast-text: #ffffff;
+  --t-phone-border: #1b211e;
+}
+
+/* 1. Saf Beyaz */
+html[data-theme="white"] {
+  --t-stage-bg: radial-gradient(ellipse at 48% 46%, #f8fafc 0, #f1f5f9 60%, #e2e8f0 100%);
+  --t-bg: #ffffff;
+  --t-surface: #ffffff;
+  --t-surface-2: #f3f4f6;
+  --t-surface-3: #f9fafb;
+  --t-border: #e5e7eb;
+  --t-border-strong: #d1d5db;
+  --t-ink: #111827;
+  --t-muted: #6b7280;
+  --t-accent: #1f775b;
+  --t-accent-dark: #14523f;
+  --t-accent-text: #1f775b;
+  --t-accent-soft: #ecfdf5;
+  --t-accent-soft-text: #065f46;
+  --t-accent-light-copy: #d1fae5;
+  --t-accent-ring: #a7f3d0;
+  --t-accent-bar: #10b981;
+}
+
+/* 2. Koyu Mod */
+html[data-theme="dark"] {
+  --t-stage-bg: radial-gradient(ellipse at 48% 46%, #131c18 0, #0b100e 55%, #070a09 100%);
+  --t-bg: #101614;
+  --t-surface: #18211e;
+  --t-surface-2: #222e2a;
+  --t-surface-3: #1d2724;
+  --t-border: #27342f;
+  --t-border-strong: #32423c;
+  --t-ink: #eef4f0;
+  --t-muted: #93a49b;
+  --t-accent: #1f775b;
+  --t-accent-dark: #155641;
+  --t-accent-text: #46c896;
+  --t-accent-soft: rgba(46, 168, 126, 0.16);
+  --t-accent-soft-text: #6ee0b4;
+  --t-accent-light-copy: #cce8d9;
+  --t-accent-ring: #6ee0b4;
+  --t-accent-bar: #3ec491;
+  --t-lav-bg: rgba(139, 124, 232, 0.15);
+  --t-lav-text: #b7acff;
+  --t-peach-bg: rgba(235, 145, 99, 0.15);
+  --t-peach-text: #f3a67e;
+  --t-blue-bg: rgba(98, 150, 235, 0.16);
+  --t-blue-text: #8eb8ff;
+  --t-rose-bg: rgba(219, 108, 126, 0.16);
+  --t-rose-text: #f294a4;
+  --t-unread-bg: #1c2823;
+  --t-unread-border: #2c4a3d;
+  --t-toast-bg: #263831;
+  --t-toast-text: #eef4f0;
+  --t-phone-border: #2d3833;
+}
+
+/* 3. Okyanus Mavisi */
+html[data-theme="ocean"] {
+  --t-stage-bg: radial-gradient(ellipse at 48% 46%, #e3eef9 0, #eef4fb 45%, #e6eef7 100%);
+  --t-bg: #f4f8fc;
+  --t-surface: #ffffff;
+  --t-surface-2: #e9f1fa;
+  --t-surface-3: #f7fafe;
+  --t-border: #e2ebf5;
+  --t-border-strong: #d0dfef;
+  --t-ink: #122338;
+  --t-muted: #71849c;
+  --t-accent: #1d6fa5;
+  --t-accent-dark: #14507a;
+  --t-accent-text: #1d6fa5;
+  --t-accent-soft: #e6f2fc;
+  --t-accent-soft-text: #165987;
+  --t-accent-light-copy: #cbe4f8;
+  --t-accent-ring: #b8ddf8;
+  --t-accent-bar: #2d8ac7;
+  --t-unread-bg: #f2f7fd;
+  --t-unread-border: #d4e5f7;
+  --t-toast-bg: #152b42;
+}
+
+/* 4. Lavanta Moru */
+html[data-theme="lavender"] {
+  --t-stage-bg: radial-gradient(ellipse at 48% 46%, #ebe7f9 0, #f4f2fb 45%, #ede9f7 100%);
+  --t-bg: #f7f5fc;
+  --t-surface: #ffffff;
+  --t-surface-2: #efecfa;
+  --t-surface-3: #faf8fe;
+  --t-border: #e9e4f5;
+  --t-border-strong: #dcd4f0;
+  --t-ink: #1e1830;
+  --t-muted: #807899;
+  --t-accent: #6c54be;
+  --t-accent-dark: #4f3b96;
+  --t-accent-text: #6c54be;
+  --t-accent-soft: #efecfb;
+  --t-accent-soft-text: #543da8;
+  --t-accent-light-copy: #ddd6fa;
+  --t-accent-ring: #d2c7fb;
+  --t-accent-bar: #8169d4;
+  --t-unread-bg: #f6f4fc;
+  --t-unread-border: #dfd8f7;
+  --t-toast-bg: #251d3d;
+}
+
+/* 5. Sıcak Mercan */
+html[data-theme="sunset"] {
+  --t-stage-bg: radial-gradient(ellipse at 48% 46%, #faece4 0, #fbf5f1 45%, #f5ebe4 100%);
+  --t-bg: #fcf7f4;
+  --t-surface: #ffffff;
+  --t-surface-2: #f8ede6;
+  --t-surface-3: #fdf9f6;
+  --t-border: #f1e6de;
+  --t-border-strong: #e6d6cb;
+  --t-ink: #291b16;
+  --t-muted: #8e7c74;
+  --t-accent: #c85a32;
+  --t-accent-dark: #9c4120;
+  --t-accent-text: #c85a32;
+  --t-accent-soft: #ffefe6;
+  --t-accent-soft-text: #a34321;
+  --t-accent-light-copy: #fbd9c8;
+  --t-accent-ring: #f9cbb4;
+  --t-accent-bar: #de7249;
+  --t-unread-bg: #fdf6f2;
+  --t-unread-border: #f5dfd2;
+  --t-toast-bg: #362018;
+}
+
+/* Smooth transitions when switching themes */
+body,
+.screen,
+.status,
+.topbar,
+.bottom-nav,
+.chat-input {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Apply overrides ONLY when a non-default theme is selected */
+html[data-theme]:not([data-theme="default"]) body {
+  background: var(--t-stage-bg);
+  color: var(--t-ink);
+}
+
+html[data-theme]:not([data-theme="default"]) .phone {
+  border-color: var(--t-phone-border);
+  background: var(--t-bg);
+}
+
+html[data-theme]:not([data-theme="default"]) .screen,
+html[data-theme]:not([data-theme="default"]) .status,
+html[data-theme]:not([data-theme="default"]) .topbar,
+html[data-theme]:not([data-theme="default"]) .chat-input {
+  background: var(--t-bg);
+  color: var(--t-ink);
+}
+
+html[data-theme]:not([data-theme="default"]) .bottom-nav {
+  background: var(--t-surface);
+  border-top-color: var(--t-border);
+}
+
+html[data-theme]:not([data-theme="default"]) .home-indicator {
+  background: var(--t-ink);
+  opacity: 0.35;
+}
+
+html[data-theme]:not([data-theme="default"]) .brand,
+html[data-theme]:not([data-theme="default"]) h1,
+html[data-theme]:not([data-theme="default"]) h2,
+html[data-theme]:not([data-theme="default"]) .lesson-info strong,
+html[data-theme]:not([data-theme="default"]) .metric-card > strong,
+html[data-theme]:not([data-theme="default"]) .continue-info strong,
+html[data-theme]:not([data-theme="default"]) .ai-banner strong,
+html[data-theme]:not([data-theme="default"]) .notice-row strong,
+html[data-theme]:not([data-theme="default"]) .category-head strong,
+html[data-theme]:not([data-theme="default"]) .course-row strong,
+html[data-theme]:not([data-theme="default"]) .doc-row strong,
+html[data-theme]:not([data-theme="default"]) .lesson-completion strong,
+html[data-theme]:not([data-theme="default"]) .exam-option strong,
+html[data-theme]:not([data-theme="default"]) .history-row strong,
+html[data-theme]:not([data-theme="default"]) .question-text,
+html[data-theme]:not([data-theme="default"]) .result-ring strong,
+html[data-theme]:not([data-theme="default"]) .result-counts strong,
+html[data-theme]:not([data-theme="default"]) .wrong-row strong,
+html[data-theme]:not([data-theme="default"]) .insight-title strong,
+html[data-theme]:not([data-theme="default"]) .schedule-mini b,
+html[data-theme]:not([data-theme="default"]) .appointment-main > strong,
+html[data-theme]:not([data-theme="default"]) .select-field strong,
+html[data-theme]:not([data-theme="default"]) .calendar-label span,
+html[data-theme]:not([data-theme="default"]) .payment-stats strong,
+html[data-theme]:not([data-theme="default"]) .installment-row strong,
+html[data-theme]:not([data-theme="default"]) .payment-amount,
+html[data-theme]:not([data-theme="default"]) .profile-completion > div:first-child,
+html[data-theme]:not([data-theme="default"]) .profile-info strong,
+html[data-theme]:not([data-theme="default"]) .instructor-row strong,
+html[data-theme]:not([data-theme="default"]) .notification-title strong,
+html[data-theme]:not([data-theme="default"]) .timer-card strong {
+  color: var(--t-ink);
+}
+
+html[data-theme]:not([data-theme="default"]) .eyebrow,
+html[data-theme]:not([data-theme="default"]) .welcome p,
+html[data-theme]:not([data-theme="default"]) .page-title p,
+html[data-theme]:not([data-theme="default"]) .lesson-info > span:last-child,
+html[data-theme]:not([data-theme="default"]) .small-unit,
+html[data-theme]:not([data-theme="default"]) .continue-info > small,
+html[data-theme]:not([data-theme="default"]) .notice-row small,
+html[data-theme]:not([data-theme="default"]) .nav-item,
+html[data-theme]:not([data-theme="default"]) .category-head small,
+html[data-theme]:not([data-theme="default"]) .course-row small,
+html[data-theme]:not([data-theme="default"]) .body-copy,
+html[data-theme]:not([data-theme="default"]) .doc-row small,
+html[data-theme]:not([data-theme="default"]) .lesson-completion small,
+html[data-theme]:not([data-theme="default"]) .exam-option small,
+html[data-theme]:not([data-theme="default"]) .stat-bars span,
+html[data-theme]:not([data-theme="default"]) .stat-bars small,
+html[data-theme]:not([data-theme="default"]) .history-row small,
+html[data-theme]:not([data-theme="default"]) .quiz-mode,
+html[data-theme]:not([data-theme="default"]) .result-head p,
+html[data-theme]:not([data-theme="default"]) .result-ring small,
+html[data-theme]:not([data-theme="default"]) .result-counts small,
+html[data-theme]:not([data-theme="default"]) .wrong-row small,
+html[data-theme]:not([data-theme="default"]) .chat-date,
+html[data-theme]:not([data-theme="default"]) .appointment-main > span:not(.eyebrow),
+html[data-theme]:not([data-theme="default"]) .appointment-actions button,
+html[data-theme]:not([data-theme="default"]) .step-text,
+html[data-theme]:not([data-theme="default"]) .form-label,
+html[data-theme]:not([data-theme="default"]) .select-field small,
+html[data-theme]:not([data-theme="default"]) .time-label small,
+html[data-theme]:not([data-theme="default"]) .status-legend span,
+html[data-theme]:not([data-theme="default"]) .payment-stats span,
+html[data-theme]:not([data-theme="default"]) .payment-stats small,
+html[data-theme]:not([data-theme="default"]) .installment-row small,
+html[data-theme]:not([data-theme="default"]) .profile-info small,
+html[data-theme]:not([data-theme="default"]) .instructor-row small,
+html[data-theme]:not([data-theme="default"]) .notification-day,
+html[data-theme]:not([data-theme="default"]) .notification-card p,
+html[data-theme]:not([data-theme="default"]) .notification-card small,
+html[data-theme]:not([data-theme="default"]) .login-content > p,
+html[data-theme]:not([data-theme="default"]) .login-label,
+html[data-theme]:not([data-theme="default"]) .login-secure,
+html[data-theme]:not([data-theme="default"]) .login-help,
+html[data-theme]:not([data-theme="default"]) .tab-row button,
+html[data-theme]:not([data-theme="default"]) .appointment-tabs button {
+  color: var(--t-muted);
+}
+
+/* Surface cards */
+html[data-theme]:not([data-theme="default"]) .lesson-card,
+html[data-theme]:not([data-theme="default"]) .metric-card,
+html[data-theme]:not([data-theme="default"]) .continue-card,
+html[data-theme]:not([data-theme="default"]) .category,
+html[data-theme]:not([data-theme="default"]) .exam-option,
+html[data-theme]:not([data-theme="default"]) .stat-card,
+html[data-theme]:not([data-theme="default"]) .answer,
+html[data-theme]:not([data-theme="default"]) .result-score,
+html[data-theme]:not([data-theme="default"]) .wrong-row,
+html[data-theme]:not([data-theme="default"]) .chat-msg p,
+html[data-theme]:not([data-theme="default"]) .quick-prompts button,
+html[data-theme]:not([data-theme="default"]) .chat-input input,
+html[data-theme]:not([data-theme="default"]) .next-appointment,
+html[data-theme]:not([data-theme="default"]) .booking-card,
+html[data-theme]:not([data-theme="default"]) .time-slots button,
+html[data-theme]:not([data-theme="default"]) .status-legend,
+html[data-theme]:not([data-theme="default"]) .payment-status-key,
+html[data-theme]:not([data-theme="default"]) .profile-completion,
+html[data-theme]:not([data-theme="default"]) .profile-info,
+html[data-theme]:not([data-theme="default"]) .notification-card,
+html[data-theme]:not([data-theme="default"]) .chip,
+html[data-theme]:not([data-theme="default"]) .notification-filter button:not(.mark-read),
+html[data-theme]:not([data-theme="default"]) .login-field {
+  background: var(--t-surface);
+  border-color: var(--t-border);
+}
+
+html[data-theme]:not([data-theme="default"]) .answer,
+html[data-theme]:not([data-theme="default"]) .chat-msg p,
+html[data-theme]:not([data-theme="default"]) .chat-input input,
+html[data-theme]:not([data-theme="default"]) .time-slots button,
+html[data-theme]:not([data-theme="default"]) .chip,
+html[data-theme]:not([data-theme="default"]) .notification-filter button:not(.mark-read),
+html[data-theme]:not([data-theme="default"]) .login-field {
+  color: var(--t-ink);
+}
+
+html[data-theme]:not([data-theme="default"]) .select-field,
+html[data-theme]:not([data-theme="default"]) .calendar-week button:not(.today),
+html[data-theme]:not([data-theme="default"]) .schedule-mini > div,
+html[data-theme]:not([data-theme="default"]) .time-slots .unavailable {
+  background: var(--t-surface-3);
+  border-color: var(--t-border);
+  color: var(--t-ink);
+}
+
+html[data-theme]:not([data-theme="default"]) .icon-btn,
+html[data-theme]:not([data-theme="default"]) .arrow-btn,
+html[data-theme]:not([data-theme="default"]) .chip span,
+html[data-theme]:not([data-theme="default"]) .notification-filter button span,
+html[data-theme]:not([data-theme="default"]) .tab-row b,
+html[data-theme]:not([data-theme="default"]) .course-lock,
+html[data-theme]:not([data-theme="default"]) .flag-btn,
+html[data-theme]:not([data-theme="default"]) .answer span,
+html[data-theme]:not([data-theme="default"]) .question-dots button,
+html[data-theme]:not([data-theme="default"]) .chat-input .attach {
+  background: var(--t-surface-2);
+  color: var(--t-ink);
+}
+
+html[data-theme]:not([data-theme="default"]) .icon-btn i {
+  border-color: var(--t-surface-2);
+}
+
+/* Borders & Dividers */
+html[data-theme]:not([data-theme="default"]) .notice-row,
+html[data-theme]:not([data-theme="default"]) .doc-row,
+html[data-theme]:not([data-theme="default"]) .history-row,
+html[data-theme]:not([data-theme="default"]) .installment-row,
+html[data-theme]:not([data-theme="default"]) .profile-info > div,
+html[data-theme]:not([data-theme="default"]) .instructor-row,
+html[data-theme]:not([data-theme="default"]) .tab-row,
+html[data-theme]:not([data-theme="default"]) .appointment-tabs {
+  border-bottom-color: var(--t-border);
+}
+
+html[data-theme]:not([data-theme="default"]) .course-row {
+  border-top-color: var(--t-border);
+}
+
+html[data-theme]:not([data-theme="default"]) .payment-stats > div {
+  border-right-color: var(--t-border);
+}
+
+html[data-theme]:not([data-theme="default"]) .tiny-progress,
+html[data-theme]:not([data-theme="default"]) .stat-bars i {
+  background: var(--t-surface-2);
+}
+
+/* Primary Accent Surfaces */
+html[data-theme]:not([data-theme="default"]) .brand-mark,
+html[data-theme]:not([data-theme="default"]) .progress-card,
+html[data-theme]:not([data-theme="default"]) .course-overview,
+html[data-theme]:not([data-theme="default"]) .course-play,
+html[data-theme]:not([data-theme="default"]) .primary-btn,
+html[data-theme]:not([data-theme="default"]) .exam-highlight,
+html[data-theme]:not([data-theme="default"]) .question-dots button.current,
+html[data-theme]:not([data-theme="default"]) .chat-input button:not(.attach),
+html[data-theme]:not([data-theme="default"]) .calendar-week .today,
+html[data-theme]:not([data-theme="default"]) .payment-total,
+html[data-theme]:not([data-theme="default"]) .answer.selected span {
+  background: var(--t-accent);
+  color: #ffffff;
+}
+
+html[data-theme]:not([data-theme="default"]) .profile-cover {
+  background: linear-gradient(120deg, var(--t-accent), var(--t-accent-dark));
+}
+
+html[data-theme]:not([data-theme="default"]) .ring {
+  background: conic-gradient(var(--t-accent-ring) 0 68%, rgba(255, 255, 255, 0.2) 68% 100%);
+}
+
+html[data-theme]:not([data-theme="default"]) .ring:before {
+  background: var(--t-accent);
+}
+
+html[data-theme]:not([data-theme="default"]) .progress-copy .light,
+html[data-theme]:not([data-theme="default"]) .progress-copy > span:last-child,
+html[data-theme]:not([data-theme="default"]) .ring small,
+html[data-theme]:not([data-theme="default"]) .course-overview .light,
+html[data-theme]:not([data-theme="default"]) .course-overview small,
+html[data-theme]:not([data-theme="default"]) .exam-highlight .light,
+html[data-theme]:not([data-theme="default"]) .exam-highlight > strong span,
+html[data-theme]:not([data-theme="default"]) .exam-trend,
+html[data-theme]:not([data-theme="default"]) .payment-total .light,
+html[data-theme]:not([data-theme="default"]) .payment-total > strong span,
+html[data-theme]:not([data-theme="default"]) .payment-summary,
+html[data-theme]:not([data-theme="default"]) .profile-cover .eyebrow,
+html[data-theme]:not([data-theme="default"]) .profile-cover p,
+html[data-theme]:not([data-theme="default"]) .calendar-week .today small {
+  color: var(--t-accent-light-copy);
+}
+
+html[data-theme]:not([data-theme="default"]) .progress-line i,
+html[data-theme]:not([data-theme="default"]) .payment-progress i,
+html[data-theme]:not([data-theme="default"]) .score-bars i {
+  background: var(--t-accent-ring);
+}
+
+html[data-theme]:not([data-theme="default"]) .tiny-progress i,
+html[data-theme]:not([data-theme="default"]) .stat-bars i b {
+  background: var(--t-accent-bar);
+}
+
+html[data-theme]:not([data-theme="default"]) .mini-ring {
+  border-color: var(--t-accent-ring);
+  border-left-color: rgba(255, 255, 255, 0.25);
+}
+
+html[data-theme]:not([data-theme="default"]) .result-ring {
+  border-color: var(--t-accent-bar);
+  border-right-color: var(--t-surface-2);
+}
+
+/* Primary Accent Text & Active States */
+html[data-theme]:not([data-theme="default"]) .welcome h1 span,
+html[data-theme]:not([data-theme="default"]) .result-head h1 span,
+html[data-theme]:not([data-theme="default"]) .title-dot,
+html[data-theme]:not([data-theme="default"]) .text-link,
+html[data-theme]:not([data-theme="default"]) .metric-card button,
+html[data-theme]:not([data-theme="default"]) .nav-item.active,
+html[data-theme]:not([data-theme="default"]) .back-link,
+html[data-theme]:not([data-theme="default"]) .doc-row button,
+html[data-theme]:not([data-theme="default"]) .lesson-completion > b,
+html[data-theme]:not([data-theme="default"]) .stat-big,
+html[data-theme]:not([data-theme="default"]) .question-meta,
+html[data-theme]:not([data-theme="default"]) .appointment-place,
+html[data-theme]:not([data-theme="default"]) .receipt,
+html[data-theme]:not([data-theme="default"]) .profile-completion > div:first-child span,
+html[data-theme]:not([data-theme="default"]) .notification-filter .mark-read,
+html[data-theme]:not([data-theme="default"]) .notification-link,
+html[data-theme]:not([data-theme="default"]) .login-content h1 span,
+html[data-theme]:not([data-theme="default"]) .password-wrap button,
+html[data-theme]:not([data-theme="default"]) .forgot-link,
+html[data-theme]:not([data-theme="default"]) .login-help a,
+html[data-theme]:not([data-theme="default"]) .arrow-btn {
+  color: var(--t-accent-text);
+}
+
+html[data-theme]:not([data-theme="default"]) .tab-row button.active,
+html[data-theme]:not([data-theme="default"]) .appointment-tabs button.active {
+  color: var(--t-accent-text);
+  border-bottom-color: var(--t-accent);
+}
+
+/* Soft Accent Pills & Surfaces */
+html[data-theme]:not([data-theme="default"]) .nav-item.active > span,
+html[data-theme]:not([data-theme="default"]) .lesson-icon,
+html[data-theme]:not([data-theme="default"]) .mint,
+html[data-theme]:not([data-theme="default"]) .mint-bg,
+html[data-theme]:not([data-theme="default"]) .chip.selected,
+html[data-theme]:not([data-theme="default"]) .notification-filter button.selected,
+html[data-theme]:not([data-theme="default"]) .course-check,
+html[data-theme]:not([data-theme="default"]) .history-badge,
+html[data-theme]:not([data-theme="default"]) .passed,
+html[data-theme]:not([data-theme="default"]) .secondary-btn,
+html[data-theme]:not([data-theme="default"]) .result-star,
+html[data-theme]:not([data-theme="default"]) .chat-msg.user p,
+html[data-theme]:not([data-theme="default"]) .appointment-date,
+html[data-theme]:not([data-theme="default"]) .confirmed,
+html[data-theme]:not([data-theme="default"]) .payment-check,
+html[data-theme]:not([data-theme="default"]) .instructor-row button,
+html[data-theme]:not([data-theme="default"]) .question-dots button.answered,
+html[data-theme]:not([data-theme="default"]) .appointment-tabs button span {
+  background: var(--t-accent-soft);
+  color: var(--t-accent-soft-text);
+  border-color: transparent;
+}
+
+html[data-theme]:not([data-theme="default"]) .answer.selected,
+html[data-theme]:not([data-theme="default"]) .time-slots button.selected,
+html[data-theme]:not([data-theme="default"]) .time-slots button:focus {
+  background: var(--t-accent-soft);
+  border-color: var(--t-accent);
+  color: var(--t-accent-soft-text);
+}
+
+html[data-theme]:not([data-theme="default"]) .done-label {
+  color: var(--t-accent-text);
+}
+
+/* Secondary / Lavender / Peach / Notification Tints */
+html[data-theme]:not([data-theme="default"]) .ai-banner,
+html[data-theme]:not([data-theme="default"]) .tip-card,
+html[data-theme]:not([data-theme="default"]) .result-cta,
+html[data-theme]:not([data-theme="default"]) .timer-card,
+html[data-theme]:not([data-theme="default"]) .quiet-btn,
+html[data-theme]:not([data-theme="default"]) .insight-card,
+html[data-theme]:not([data-theme="default"]) .bot-avatar,
+html[data-theme]:not([data-theme="default"]) .lavender,
+html[data-theme]:not([data-theme="default"]) .lilac,
+html[data-theme]:not([data-theme="default"]) .installment-icon.future {
+  background: var(--t-lav-bg);
+  color: var(--t-lav-text);
+}
+
+html[data-theme]:not([data-theme="default"]) .ai-banner .eyebrow,
+html[data-theme]:not([data-theme="default"]) .banner-arrow,
+html[data-theme]:not([data-theme="default"]) .insight-card button,
+html[data-theme]:not([data-theme="default"]) .mini-action,
+html[data-theme]:not([data-theme="default"]) .chat-msg small,
+html[data-theme]:not([data-theme="default"]) .quick-prompts button,
+html[data-theme]:not([data-theme="default"]) .schedule-mini > span {
+  color: var(--t-lav-text);
+}
+
+html[data-theme]:not([data-theme="default"]) .ai-banner p,
+html[data-theme]:not([data-theme="default"]) .tip-card p,
+html[data-theme]:not([data-theme="default"]) .insight-card p,
+html[data-theme]:not([data-theme="default"]) .insight-title small,
+html[data-theme]:not([data-theme="default"]) .schedule-mini small {
+  color: var(--t-muted);
+}
+
+html[data-theme]:not([data-theme="default"]) .ai-spark,
+html[data-theme]:not([data-theme="default"]) .insight-title > span {
+  background: var(--t-surface);
+  color: var(--t-lav-text);
+}
+
+html[data-theme]:not([data-theme="default"]) .peach,
+html[data-theme]:not([data-theme="default"]) .peach-bg,
+html[data-theme]:not([data-theme="default"]) .metric-icon,
+html[data-theme]:not([data-theme="default"]) .installment-icon,
+html[data-theme]:not([data-theme="default"]) .wrong-row > span {
+  background: var(--t-peach-bg);
+  color: var(--t-peach-text);
+}
+
+html[data-theme]:not([data-theme="default"]) .exam .metric-icon {
+  background: var(--t-lav-bg);
+  color: var(--t-lav-text);
+}
+
+html[data-theme]:not([data-theme="default"]) .blue {
+  background: var(--t-blue-bg);
+  color: var(--t-blue-text);
+}
+
+html[data-theme]:not([data-theme="default"]) .rose {
+  background: var(--t-rose-bg);
+  color: var(--t-rose-text);
+}
+
+html[data-theme]:not([data-theme="default"]) .notification-card.unread {
+  background: var(--t-unread-bg);
+  border-color: var(--t-unread-border);
+}
+
+html[data-theme]:not([data-theme="default"]) .toast {
+  background: var(--t-toast-bg);
+  color: var(--t-toast-text);
+}
+
+/* Dark theme special adjustments for video/login/avatars */
+html[data-theme="dark"] .desktop-note,
+html[data-theme="dark"] .side-note,
+html[data-theme="dark"] .side-note span:last-child {
+  color: #9bb0a5;
+}
+
+html[data-theme="dark"] .desktop-note strong,
+html[data-theme="dark"] .side-note strong {
+  color: #52d19e;
+}
+
+html[data-theme="dark"] .login-art {
+  background: linear-gradient(140deg, #1b2f26, #111f19);
+}
+
+html[data-theme="dark"] .login-art:before,
+html[data-theme="dark"] .login-art:after {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+html[data-theme="dark"] .login-sun {
+  background: #f3e4b2;
+  box-shadow: 0 0 24px rgba(243, 228, 178, 0.25);
+}
+
+html[data-theme="dark"] .login-road {
+  background: #23382e;
+}
+
+html[data-theme="dark"] .login-car {
+  background: #1a2420;
+  color: #52d19e;
+}
+
+html[data-theme="dark"] .answer.correct {
+  background: rgba(77, 156, 111, 0.2);
+  border-color: #4d9c6f;
+}
+
+html[data-theme="dark"] .answer.wrong {
+  background: rgba(214, 118, 103, 0.2);
+  border-color: #d67667;
+}
+
+html[data-theme="dark"] input::placeholder {
+  color: #7c8d84;
+}
+
+html[data-theme="dark"] .overdue-label {
+  color: #f3a67e;
+}
+
+html[data-theme="dark"] .due-label {
+  color: #b7acff;
+}
+
+html[data-theme="dark"] .paid-key {
+  color: #6ee0b4;
+}
+
+html[data-theme="dark"] .failed-key {
+  color: #f294a4;
+}
+
+html[data-theme="dark"] .waiting-key {
+  color: #f2c478;
+}
+
+html[data-theme]:not([data-theme="default"]) .profile-avatar button {
+  border-color: var(--t-accent-dark);
+  color: var(--t-accent-text);
+}
+
+html[data-theme="ocean"] .login-art {
+  background: linear-gradient(140deg, #d7e8f7, #aecde8);
+}
+
+html[data-theme="ocean"] .login-road {
+  background: #2c5b7c;
+}
+
+html[data-theme="ocean"] .login-car {
+  color: #1d6fa5;
+}
+
+html[data-theme="lavender"] .login-art {
+  background: linear-gradient(140deg, #e5dff8, #c7bcee);
+}
+
+html[data-theme="lavender"] .login-road {
+  background: #554296;
+}
+
+html[data-theme="lavender"] .login-car {
+  color: #6c54be;
+}
+
+html[data-theme="sunset"] .login-art {
+  background: linear-gradient(140deg, #fbe4d8, #efc1ac);
+}
+
+html[data-theme="sunset"] .login-road {
+  background: #8a432a;
+}
+
+html[data-theme="sunset"] .login-car {
+  color: #c85a32;
+}
+
+/* === Theme Selector UI & Refined Header/Nav Icons === */
+.top-actions .icon-btn,
+.top-actions .avatar-mini {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.top-actions .icon-btn i {
+  right: 8px;
+  top: 8px;
+}
+
+.theme-btn {
+  font-size: 16px;
+  color: var(--t-ink);
+}
+
+.bottom-nav .nav-item > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+}
+
+.theme-picker-card {
+  background: var(--t-surface);
+  border: 1px solid var(--t-border);
+  border-radius: 13px;
+  padding: 12px;
+}
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.theme-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 9px;
+  border-radius: 11px;
+  background: var(--t-surface-3);
+  border: 1.5px solid var(--t-border);
+  color: var(--t-ink);
+  text-align: left;
+  transition: border-color 0.16s ease, background-color 0.16s ease, transform 0.12s ease;
+}
+
+.theme-option:active {
+  transform: scale(0.97);
+}
+
+.theme-option.active {
+  border-color: var(--t-accent);
+  background: var(--t-accent-soft);
+}
+
+.theme-swatches {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+}
+
+.swatch-bg {
+  width: 18px;
+  height: 18px;
+  border-radius: 6px;
+  border: 1px solid rgba(128, 128, 128, 0.25);
+  display: inline-block;
+}
+
+.swatch-accent {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.theme-check {
+  margin-left: auto;
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--t-accent-text);
+  opacity: 0;
+}
+
+.theme-option.active .theme-check {
+  opacity: 1;
+}
+
+.theme-option strong {
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--t-ink);
+  line-height: 1.2;
+}
+
+.theme-option small {
+  font-size: 7px;
+  color: var(--t-muted);
+}
+
+/* Modal / Bottom Sheet inside phone screen */
+.theme-modal {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 20, 0.45);
+  backdrop-filter: blur(2px);
+  display: none;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 30;
+  padding: 12px;
+}
+
+.theme-modal.open {
+  display: flex;
+  animation: fadeBackdrop 0.18s ease;
+}
+
+@keyframes fadeBackdrop {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.theme-sheet {
+  width: 100%;
+  background: var(--t-surface);
+  border: 1px solid var(--t-border);
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+  animation: slideSheet 0.2s ease;
+}
+
+@keyframes slideSheet {
+  from { transform: translateY(16px); opacity: 0.5; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.theme-sheet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.theme-sheet-head .eyebrow {
+  margin-bottom: 3px;
+}
+
+.theme-sheet-head strong {
+  font: 800 15px Manrope, sans-serif;
+  color: var(--t-ink);
+}
+
+.theme-close {
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+  background: var(--t-surface-2);
+  color: var(--t-ink);
+  font-size: 14px;
+  display: grid;
+  place-items: center;
+}
+
+/* === Interactive Appointments Cards & Cancel Modal === */
+#appointmentList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.next-appointment.clickable {
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.16s ease;
+}
+
+.next-appointment.clickable:active {
+  transform: scale(0.985);
+}
+
+.status-pill.pending {
+  background: #fff4e4;
+  color: #b87624;
+}
+
+html[data-theme="dark"] .status-pill.pending {
+  background: rgba(230, 167, 85, 0.18);
+  color: #f2c478;
+}
+
+.status-pill.completed {
+  background: var(--t-surface-2);
+  color: var(--t-muted);
+}
+
+.appt-tap-hint {
+  font-size: 7px;
+  color: var(--t-muted);
+  margin-top: 2px;
+}
+
+.appt-empty-card {
+  padding: 16px 14px;
+  border-radius: 14px;
+  border: 1px dashed var(--t-border-strong);
+  background: var(--t-surface);
+  color: var(--t-muted);
+  font-size: 10px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.instructor-menu {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  margin: -8px 0 14px;
+}
+
+.instructor-menu.open {
+  display: flex;
+}
+
+.instructor-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 10px;
+  background: var(--t-surface-3);
+  border: 1px solid var(--t-border);
+  text-align: left;
+  color: var(--t-ink);
+}
+
+.instructor-option.active {
+  border-color: var(--t-accent);
+  background: var(--t-accent-soft);
+}
+
+.instructor-option > span:nth-child(2) {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.instructor-option strong {
+  font-size: 9px;
+  color: var(--t-ink);
+}
+
+.instructor-option small {
+  font-size: 7px;
+  color: var(--t-muted);
+}
+
+.time-slots button.unavailable {
+  pointer-events: none;
+  opacity: 0.65;
+}
+
+.appt-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--t-surface-3);
+  border: 1px solid var(--t-border);
+  margin-bottom: 14px;
+}
+
+.appt-modal-body p {
+  margin: 0;
+  font-size: 10px;
+  color: var(--t-ink);
+}
+
+.appt-modal-status {
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--t-accent-text);
+  margin-top: 2px;
+}
+
+.appt-modal-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.danger-btn {
+  flex: 1.4;
+  height: 42px;
+  border-radius: 11px;
+  background: #fdeeed;
+  color: #c24d40;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+html[data-theme="dark"] .danger-btn {
+  background: rgba(214, 118, 103, 0.2);
+  color: #f294a4;
+}
+
+.appt-keep-btn {
+  flex: 1;
+  height: 42px;
+  border-radius: 11px;
+}

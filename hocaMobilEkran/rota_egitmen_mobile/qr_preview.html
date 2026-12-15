@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rota Eğitmen — Expo Go QR Kod</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #f5f7fb;
+      color: #172b47;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 24px;
+    }
+    .card {
+      background: white;
+      border: 1px solid #edf0f4;
+      border-radius: 28px;
+      padding: 36px 32px;
+      box-shadow: 0 16px 48px rgba(20, 43, 74, 0.08);
+      max-width: 440px;
+      width: 100%;
+      text-align: center;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 24px;
+      font-weight: 800;
+      color: #192f4e;
+      margin-bottom: 8px;
+    }
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: #e4ecff;
+      color: #3668e8;
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      font-weight: 800;
+    }
+    .brand-light {
+      color: #71819a;
+      font-weight: 500;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      color: #7688a2;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 23px;
+      font-weight: 800;
+      margin: 0 0 10px 0;
+      color: #142b4a;
+      letter-spacing: -0.5px;
+    }
+    p {
+      font-size: 13px;
+      color: #738197;
+      margin: 0 0 24px 0;
+      line-height: 1.6;
+    }
+    .qr-box {
+      background: #ffffff;
+      padding: 16px;
+      border-radius: 20px;
+      border: 2px dashed #3668e8;
+      display: inline-block;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 20px rgba(54, 104, 232, 0.08);
+    }
+    .qr-box img {
+      display: block;
+      width: 250px;
+      height: 250px;
+      border-radius: 10px;
+    }
+    .url-box {
+      background: #eaf0ff;
+      color: #345fc6;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 11px 16px;
+      border-radius: 12px;
+      word-break: break-all;
+      margin-bottom: 20px;
+      border: 1px solid #d5e2ff;
+    }
+    .steps {
+      text-align: left;
+      background: #f7f9fd;
+      border-radius: 16px;
+      padding: 18px 20px;
+      font-size: 12px;
+      color: #43556f;
+      line-height: 1.7;
+      border: 1px solid #edf1f7;
+    }
+    .steps ol {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .steps li {
+      margin-bottom: 6px;
+    }
+    .steps li:last-child {
+      margin-bottom: 0;
+    }
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #e6f5ee;
+      color: #419475;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      background: #419475;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">
+      <div class="brand-mark">↗</div>
+      <span>rota<span class="brand-light">.sürücü</span></span>
+    </div>
+    <div class="eyebrow">Eğitmen Mobil Uygulaması</div>
+    
+    <div>
+      <span class="status-badge">
+        <span class="status-dot"></span> Canlı Önizlemeye Hazır
+      </span>
+    </div>
+
+    <h1>Telefonda Canlı Çalıştır</h1>
+    <p>Aşağıdaki QR kodu <strong>Expo Go</strong> uygulaması ile taratarak Rota Eğitmen mobil uygulamasını anında telefonunuzda açabilirsiniz.</p>
+
+    <div class="qr-box">
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=260x260&data=exp://10.136.139.211:8081" alt="Expo QR Code">
+    </div>
+
+    <div class="url-box">exp://10.136.139.211:8081</div>
+
+    <div class="steps">
+      <ol>
+        <li>Bilgisayarınızda <strong>Uygulamayi_Baslat.bat</strong> dosyasını çalıştırın (Expo sunucusu arka planda açılır).</li>
+        <li>Telefonunuzun ve bilgisayarınızın <strong>aynı Wi-Fi ağına</strong> bağlı olduğundan emin olun.</li>
+        <li><strong>Android:</strong> Expo Go uygulamasını açıp <em>"Scan QR code"</em> butonuna basın.</li>
+        <li><strong>iOS:</strong> iPhone Kamera uygulamasını açıp yukarıdaki QR koda tutun veya Expo Go içerisinden bağlantıyı açın.</li>
+      </ol>
+    </div>
+  </div>
+</body>
+</html>

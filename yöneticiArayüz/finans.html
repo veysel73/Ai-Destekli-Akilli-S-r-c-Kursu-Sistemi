@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Muhasebe — Rota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="module.css">
+  <link rel="stylesheet" href="ui-actions.css">
+  <link rel="stylesheet" href="finans.css">
+  <script src="page-shell.js" defer></script>
+  <script src="page-content-common.js" defer></script>
+  <script src="finans.js" defer></script>
+  <script src="page-content.js" defer></script>
+  <script src="ui-actions.js" defer></script>
+</head>
+<body data-page="finans">
+  <template id="pageContentTemplate">
+<div class="module-tabs">
+  <button class="selected" data-tab="fin-overview">Finans özeti</button>
+  <button data-tab="fin-payments">Gelir ve ödemeler</button>
+  <button data-tab="fin-expenses">Gider yönetimi</button>
+  <button data-tab="fin-installments">Taksit ve borçlar</button>
+  <button data-tab="fin-forecast">Finansal tahmin</button>
+  </div>
+  <div class="module-view selected" id="fin-overview">
+    <section class="stat-grid">
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Toplam gelir</span>
+    <span class="stat-icon icon-green">₺</span>
+    </div>
+    <div class="stat-value">₺428.600</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 11,4%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Toplam gider</span>
+    <span class="stat-icon icon-peach">↘</span>
+    </div>
+    <div class="stat-value">₺182.400</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 4,2%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Net kâr</span>
+    <span class="stat-icon icon-blue">↗</span>
+    </div>
+    <div class="stat-value">₺246.200</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 16,8%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Bekleyen alacak</span>
+    <span class="stat-icon icon-yellow">◷</span>
+    </div>
+    <div class="stat-value">₺46.800</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">18 kursiyer</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    </section>
+  <section class="dashboard-grid">
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Gelir ve gider trendi</h2>
+    <p>Son 6 ay</p>
+    </div>
+    </div>
+    <div class="chart-summary">
+  <strong>₺1.284.500</strong>
+  <span class="trend trend-up">↗ 14,6%</span>
+  </div>
+  <div class="chart-wrap">
+  <div class="y-labels">
+  <span>₺400k</span>
+  <span>₺300k</span>
+  <span>₺200k</span>
+  <span>₺100k</span>
+  <span>₺0</span>
+  </div>
+  <div class="chart-area">
+  <div class="grid-lines">
+  <i>
+  </i>
+  <i>
+  </i>
+  <i>
+  </i>
+  <i>
+  </i>
+  <i>
+  </i>
+  </div>
+  <svg class="line-chart" viewBox="0 0 700 190" preserveAspectRatio="none">
+  <path class="area-path" d="M0 135 C45 130 58 106 116 114 S183 135 233 95 S300 105 350 72 S414 83 466 54 S525 75 583 42 S645 52 700 20 L700 190 L0 190Z"/>
+  <path class="line-revenue" d="M0 135 C45 130 58 106 116 114 S183 135 233 95 S300 105 350 72 S414 83 466 54 S525 75 583 42 S645 52 700 20"/>
+  <path class="line-expense" d="M0 164 C50 157 69 149 116 151 S182 141 233 145 S301 126 350 137 S420 116 466 125 S530 105 583 112 S650 94 700 101"/>
+  </svg>
+  <div class="x-labels">
+  <span>Haz</span>
+  <span>Tem</span>
+  <span>Ağu</span>
+  <span>Eyl</span>
+  <span>Eki</span>
+  <span>Kas</span>
+  </div>
+  </div>
+  </div>
+    </article>
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Ödeme dağılımı</h2>
+    <p>Tahsilat yöntemlerine göre</p>
+    </div>
+    </div>
+    <div class="finance-breakdown">
+  <div>
+  <span>Banka / kredi kartı</span>
+  <strong>₺246.300</strong>
+  <i style="--w:72%">
+  </i>
+  </div>
+  <div>
+  <span>Banka transferi</span>
+  <strong>₺128.400</strong>
+  <i style="--w:49%">
+  </i>
+  </div>
+  <div>
+  <span>Nakit</span>
+  <strong>₺53.900</strong>
+  <i style="--w:25%">
+  </i>
+  </div>
+  </div>
+    </article>
+    </section>
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Son tahsilatlar</h2>
+    <p>Kursiyerlerden alınan son ödemeler</p>
+    </div>
+    </div>
+    <div class="table-scroll">
+    <table>
+    <thead>
+    <tr>
+    <th>KURSİYER</th>
+    <th>TARİH</th>
+    <th>YÖNTEM</th>
+    <th>AÇIKLAMA</th>
+    <th>TUTAR</th>
+    <th>DURUM</th>
+    <th>KALAN BORÇ</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-lilac">AD</div>
+    <div>
+    <strong>Ayşe Demir</strong>
+    <small>4 Kasım 2026</small>
+    </div>
+    </div>
+    </td>
+    <td>04 Kas 2026</td>
+    <td>Banka kartı</td>
+    <td>Kurs ücreti</td>
+    <td>₺8.500</td>
+    <td>
+    <span class="status status-active">Alındı</span>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-sky">MA</div>
+    <div>
+    <strong>Mert Akın</strong>
+    <small>4 Kasım 2026</small>
+    </div>
+    </div>
+    </td>
+    <td>04 Kas 2026</td>
+    <td>Havale</td>
+    <td>2. taksit</td>
+    <td>₺4.000</td>
+    <td>
+    <span class="status status-active">Alındı</span>
+    </td>
+    </tr>
+    </tbody>
+    </table>
+    </div>
+    </article>
+    </div>
+  <div class="module-view" id="fin-payments">
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Ödeme geçmişi</h2>
+    <p>Kursiyer tahsilatları ve ödeme yöntemleri</p>
+    </div>
+    </div>
+    <div class="filter-row">
+  <input class="field" placeholder="Kursiyer ara">
+  <select class="field">
+  <option>Tüm ödeme durumları</option>
+  <option>Tahsil edildi</option>
+  <option>Bekliyor</option>
+  <option>Kısmi ödeme</option>
+  <option>İptal edildi</option>
+  </select>
+  <button class="button button-primary" data-open-form="Yeni ödeme kaydı">＋ Yeni ödeme</button>
+  </div>
+    <div class="table-scroll">
+    <table>
+    <thead>
+    <tr>
+    <th>KURSİYER</th>
+    <th>TUTAR</th>
+    <th>TARİH</th>
+    <th>YÖNTEM</th>
+    <th>AÇIKLAMA</th>
+    <th>DURUM</th>
+    <th>KALAN BORÇ</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-lilac">AD</div>
+    <div>
+    <strong>Ayşe Demir</strong>
+    <small>B sınıfı</small>
+    </div>
+    </div>
+    </td>
+    <td>₺8.500</td>
+    <td>04 Kas 2026</td>
+    <td>Banka kartı</td>
+    <td>Kurs ücreti</td>
+    <td>
+    <span class="status status-active">Tahsil edildi</span>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-sky">MA</div>
+    <div>
+    <strong>Mert Akın</strong>
+    <small>B sınıfı</small>
+    </div>
+    </div>
+    </td>
+    <td>₺4.000</td>
+    <td>04 Kas 2026</td>
+    <td>Havale</td>
+    <td>2. taksit</td>
+    <td>
+    <span class="status status-active">Tahsil edildi</span>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-sand">KY</div>
+    <div>
+    <strong>Kerem Yıldız</strong>
+    <small>B sınıfı</small>
+    </div>
+    </div>
+    </td>
+    <td>₺4.000</td>
+    <td>08 Kas 2026</td>
+    <td>Bekleniyor</td>
+    <td>3. taksit</td>
+    <td>
+    <span class="status status-pending">Bekliyor</span>
+    </td>
+    </tr>
+    </tbody>
+    </table>
+    </div>
+    </article>
+    </div>
+  <div class="module-view" id="fin-expenses">
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Gider yönetimi</h2>
+    <p>Personel, araç ve işletme harcamaları</p>
+    </div>
+    </div>
+    <div class="finance-metrics">
+  <div>
+  <small>Bu ay toplam gider</small>
+  <strong>₺182.400</strong>
+  </div>
+  <div>
+  <small>Araç ve yakıt</small>
+  <strong>₺48.250</strong>
+  </div>
+  <div>
+  <small>Personel</small>
+  <strong>₺96.000</strong>
+  </div>
+  </div>
+  <div class="filter-row">
+  <select class="field">
+  <option>Tüm kategoriler</option>
+  <option>Yakıt</option>
+  <option>Bakım</option>
+  <option>Kira</option>
+  </select>
+  <button class="button button-primary" data-open-form="Yeni gider ekle">＋ Gider ekle</button>
+  </div>
+    <div class="table-scroll">
+    <table>
+    <thead>
+    <tr>
+    <th>KATEGORİ</th>
+    <th>TARİH</th>
+    <th>İLGİLİ</th>
+    <th>AÇIKLAMA</th>
+    <th>TUTAR</th>
+    <th>BELGE</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>Yakıt</td>
+    <td>04 Kas 2026</td>
+    <td>34 ABC 123</td>
+    <td>Aylık yakıt alımı</td>
+    <td>₺6.200</td>
+    <td>Fişi görüntüle</td>
+    </tr>
+    <tr>
+    <td>Personel</td>
+    <td>01 Kas 2026</td>
+    <td>Mehmet Yılmaz</td>
+    <td>Eğitmen maaş ödemesi</td>
+    <td>₺24.000</td>
+    <td>Dekont</td>
+    </tr>
+    <tr>
+    <td>Bakım</td>
+    <td>28 Eki 2026</td>
+    <td>34 MNR 42</td>
+    <td>Periyodik bakım</td>
+    <td>₺3.850</td>
+    <td>Fatura</td>
+    </tr>
+    </tbody>
+    </table>
+    </div>
+    </article>
+    </div>
+  <div class="module-view" id="fin-installments">
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Taksit ve borç takibi</h2>
+    <p>Ödenen, bekleyen ve gecikmiş kurs ücretleri</p>
+    </div>
+    </div>
+    <div class="table-scroll">
+    <table>
+    <thead>
+    <tr>
+    <th>KURSİYER</th>
+    <th>TOPLAM ÜCRET</th>
+    <th>ÖDENEN</th>
+    <th>KALAN BORÇ</th>
+    <th>TAKSİT</th>
+    <th>SONRAKİ ÖDEME</th>
+    <th>DURUM</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-lilac">KY</div>
+    <div>
+    <strong>Kerem Yıldız</strong>
+    <small>B sınıfı</small>
+    </div>
+    </div>
+    </td>
+    <td>₺24.000</td>
+    <td>₺16.000</td>
+    <td>₺8.000</td>
+    <td>4 / 6</td>
+    <td>08 Kas 2026</td>
+    <td>
+    <span class="status status-pending">Bekliyor</span>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-rose">EÇ</div>
+    <div>
+    <strong>Emir Çelik</strong>
+    <small>B sınıfı</small>
+    </div>
+    </div>
+    </td>
+    <td>₺24.000</td>
+    <td>₺8.000</td>
+    <td>₺16.000</td>
+    <td>2 / 6</td>
+    <td>25 Eki 2026</td>
+    <td>
+    <span class="status status-pending">Gecikmiş</span>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-sky">SA</div>
+    <div>
+    <strong>Selin Aksoy</strong>
+    <small>A2 sınıfı</small>
+    </div>
+    </div>
+    </td>
+    <td>₺19.500</td>
+    <td>₺19.500</td>
+    <td>₺0</td>
+    <td>5 / 5</td>
+    <td>Tamamlandı</td>
+    <td>
+    <span class="status status-active">Ödendi</span>
+    </td>
+    </tr>
+    </tbody>
+    </table>
+    </div>
+    </article>
+    </div>
+  <div class="module-view" id="fin-forecast">
+  <section class="stat-grid">
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Gelecek ay tahmini gelir</span>
+    <span class="stat-icon icon-green">↗</span>
+    </div>
+    <div class="stat-value">₺462.000</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">%78 güven aralığı</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Tahmini gider</span>
+    <span class="stat-icon icon-peach">↘</span>
+    </div>
+    <div class="stat-value">₺196.500</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">%72 güven aralığı</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Tahmini net kâr</span>
+    <span class="stat-icon icon-blue">₺</span>
+    </div>
+    <div class="stat-value">₺265.500</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">Yukarı yönlü</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    </section>
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Gelir ve gider öngörüsü</h2>
+    <p>Geçmiş dönem verilerine göre gelecek 6 ay</p>
+    </div>
+    </div>
+    <div class="forecast-chart">
+    <div>
+  <span>Ara</span>
+  <i style="--h:83%">
+  </i>
+  <b>₺462b</b>
+  </div>
+    <div>
+  <span>Oca</span>
+  <i style="--h:77%">
+  </i>
+  <b>₺438b</b>
+  </div>
+    <div>
+  <span>Şub</span>
+  <i style="--h:88%">
+  </i>
+  <b>₺481b</b>
+  </div>
+    <div>
+  <span>Mar</span>
+  <i style="--h:93%">
+  </i>
+  <b>₺505b</b>
+  </div>
+    </div>
+    </article>
+    <div class="analysis-note">
+  <strong>Rota analiz notu</strong>
+  <p>Kayıt eğilimi ve tahsilat geçmişi, önümüzdeki ay gelirinde artış olabileceğini gösteriyor. Yakıt giderleri son 30 günde ortalamanın üzerinde seyrediyor; araç rotalarının ve yakıt alımlarının incelenmesi önerilir.</p>
+  <span>Bu değerler geçmiş verilere dayalı öngörülerdir; kesin finansal sonuç veya garanti değildir.</span>
+  </div>
+  </div>
+  </template>
+</body>
+</html>

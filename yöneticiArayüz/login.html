@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f6f4">
+  <title>Yönetici girişi — Rota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="module.css">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+<main class="login-layout">
+<section class="login-story"><a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 32 32"><path d="M6 23.5 12.3 8h3.1l-6.2 15.5H6Zm9.8 0L22 8h3.2l-6.3 15.5h-3.1Z"/><path d="M5 26h22"/></svg></span><span class="brand-name">rota<span>.</span><small>SÜRÜCÜ KURSU</small></span></a>
+<div class="story-copy"><span class="eyebrow">ROTA YÖNETİM PLATFORMU</span>
+<h1>Kursunuzun tüm<br>yolları burada<br><em>birleşiyor.</em>
+</h1>
+<p>Kursiyerlerden ders programına, araç filosundan finans yönetimine kadar her şey kontrolünüz altında.
+</p>
+</div>
+<div class="story-stats">
+<div><strong>248</strong><span>aktif kursiyer</span>
+</div>
+<div><strong>12</strong><span>eğitmen</span>
+</div>
+<div><strong>86%</strong><span>sınav başarısı</span>
+</div>
+</div>
+<div class="story-bottom">© 2026 Rota Sürücü Kursu <span>Güvenli ve kolay yönetim</span>
+</div>
+</section>
+<section class="login-side">
+<div class="login-card">
+<div class="eyebrow">YÖNETİCİ PANELİ
+</div>
+<h2>Tekrar hoş geldiniz
+</h2>
+<p class="login-intro">Devam etmek için hesabınıza giriş yapın.
+</p>
+<form id="loginForm">
+<label>E-posta veya kullanıcı adı<input class="field" required autocomplete="username" placeholder="ornek@rotakursu.com">
+</label>
+<label>Şifre
+<div class="password-field"><input class="field" required type="password" id="password" autocomplete="current-password" placeholder="Şifrenizi girin"><button type="button" id="togglePassword" aria-label="Şifreyi göster">Göster</button>
+</div>
+</label>
+<div class="login-options">
+<label class="remember"><input type="checkbox"> Beni hatırla
+</label><button type="button" class="text-link" id="forgotPassword">Şifremi unuttum</button>
+</div><button type="submit" class="button button-primary login-submit">Giriş yap <span>→</span></button>
+<div class="login-note"><span>▣</span> Hesabınız güvenli bağlantı ile korunmaktadır.
+</div>
+</form>
+<div class="login-toast" id="loginToast">
+</div>
+</div>
+<div class="login-foot">Yardıma mı ihtiyacınız var? <a href="mailto:destek@rotakursu.com">Destek ekibiyle iletişime geçin</a>
+</div>
+</section>
+</main>
+<script src="login.js">
+</script>
+</body>
+</html>

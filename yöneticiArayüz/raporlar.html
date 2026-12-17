@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Raporlar — Rota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="module.css">
+  <link rel="stylesheet" href="ui-actions.css">
+  <link rel="stylesheet" href="raporlar.css">
+  <script src="page-shell.js" defer></script>
+  <script src="page-content-common.js" defer></script>
+  <script src="raporlar.js" defer></script>
+  <script src="page-content.js" defer></script>
+  <script src="ui-actions.js" defer></script>
+</head>
+<body data-page="raporlar">
+  <template id="pageContentTemplate">
+<section class="stat-grid">
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Bu ay kayıt</span>
+    <span class="stat-icon icon-blue">♙</span>
+    </div>
+    <div class="stat-value">24</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 18,2%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Eğitmen dersleri</span>
+    <span class="stat-icon icon-green">▦</span>
+    </div>
+    <div class="stat-value">386</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 9,3%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Sınav başarı oranı</span>
+    <span class="stat-icon icon-peach">✓</span>
+    </div>
+    <div class="stat-value">86,4%</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 2,1%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Araç giderleri</span>
+    <span class="stat-icon icon-yellow">▱</span>
+    </div>
+    <div class="stat-value">₺28.450</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">Bu ay</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    </section>
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Rapor merkezi</h2>
+    <p>Bir rapor seçin, dönemini belirleyin ve dışa aktarın</p>
+    </div>
+    </div>
+    <div class="report-grid">
+    <div class="report-card" data-report="students"><button type="button" class="report-card-main"><span class="stat-icon icon-blue">♙</span><span><strong>Kursiyer kayıt raporu</strong><small>Kayıt ve sınıf dağılımı</small></span><b>→</b></button><button type="button" class="report-card-download" data-report-download="csv">CSV indir</button></div>
+    <div class="report-card" data-report="instructors"><button type="button" class="report-card-main"><span class="stat-icon icon-blue">♧</span><span><strong>Eğitmen çalışma raporu</strong><small>Ders sayısı ve performans</small></span><b>→</b></button><button type="button" class="report-card-download" data-report-download="csv">CSV indir</button></div>
+    <div class="report-card" data-report="vehicle-expenses"><button type="button" class="report-card-main"><span class="stat-icon icon-blue">▱</span><span><strong>Araç gider raporu</strong><small>Bakım, yakıt ve onarım</small></span><b>→</b></button><button type="button" class="report-card-download" data-report-download="csv">CSV indir</button></div>
+    <div class="report-card" data-report="income-expenses"><button type="button" class="report-card-main"><span class="stat-icon icon-blue">₺</span><span><strong>Gelir-gider raporu</strong><small>Tahsilat ve harcama özeti</small></span><b>→</b></button><button type="button" class="report-card-download" data-report-download="csv">CSV indir</button></div>
+    <div class="report-card" data-report="debts"><button type="button" class="report-card-main"><span class="stat-icon icon-blue">◷</span><span><strong>Borç ve ödeme raporu</strong><small>Taksitler ve gecikmeler</small></span><b>→</b></button><button type="button" class="report-card-download" data-report-download="csv">CSV indir</button></div>
+    <div class="report-card" data-report="exam-results"><button type="button" class="report-card-main"><span class="stat-icon icon-blue">✓</span><span><strong>Sınav başarı raporu</strong><small>Sınav sonuçları ve oranlar</small></span><b>→</b></button><button type="button" class="report-card-download" data-report-download="csv">CSV indir</button></div>
+    </div>
+  <div class="filter-row report-filters">
+  <select class="field" id="reportPeriod">
+  <option>Bu ay</option>
+  <option>Son 3 ay</option>
+  <option>Bu yıl</option>
+  </select>
+  <button class="button button-secondary" data-report-format="pdf">PDF indir</button>
+  <button class="button button-secondary" data-report-format="csv">CSV / Excel indir</button>
+  </div>
+    </article>
+  </template>
+</body>
+</html>

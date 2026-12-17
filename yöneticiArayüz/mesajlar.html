@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mesajlar — Rota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="module.css">
+  <link rel="stylesheet" href="ui-actions.css">
+  <link rel="stylesheet" href="mesajlar.css">
+  <script src="page-shell.js" defer></script>
+  <script src="page-content-common.js" defer></script>
+  <script src="mesajlar.js" defer></script>
+  <script src="page-content.js" defer></script>
+  <script src="ui-actions.js" defer></script>
+</head>
+<body data-page="mesajlar">
+  <template id="pageContentTemplate">
+<div class="module-tabs">
+  <button type="button" class="selected" role="tab" aria-selected="true" aria-controls="msg-in" data-tab="msg-in">Gelen kutusu</button>
+  <button type="button" role="tab" aria-selected="false" aria-controls="msg-out" data-tab="msg-out">Giden mesajlar</button>
+  <button type="button" role="tab" aria-selected="false" aria-controls="msg-notifications" data-tab="msg-notifications">Bildirim kutusu</button>
+  </div>
+  <div class="module-view selected" id="msg-in">
+    <section class="messages-layout panel">
+  <div class="inbox-list">
+  <div class="inbox-heading">
+  <strong>Gelen kutusu</strong>
+  <span class="status status-active">3 yeni</span>
+  </div>
+  <input class="field" placeholder="Mesajlarda ara">
+    <button class="inbox-item chosen">
+    <div class="person-cell">
+    <div class="avatar avatar-lilac">AD</div>
+    <div>
+    <strong>Ayşe Demir</strong>
+    <small>Direksiyon dersi saati hakkında</small>
+    </div>
+    </div>
+    <time>09:32</time>
+  </button>
+    <button class="inbox-item ">
+    <div class="person-cell">
+    <div class="avatar avatar-sand">KY</div>
+    <div>
+    <strong>Kerem Yıldız</strong>
+    <small>Ödeme dekontumu iletiyorum</small>
+    </div>
+    </div>
+    <time>Dün</time>
+  </button>
+    <button class="inbox-item ">
+    <div class="person-cell">
+    <div class="avatar avatar-sky">SK</div>
+    <div>
+    <strong>Selin Kaya</strong>
+    <small>Haftalık program güncellemesi</small>
+    </div>
+    </div>
+    <time>Dün</time>
+  </button>
+    <button class="inbox-item ">
+    <div class="person-cell">
+    <div class="avatar avatar-rose">MA</div>
+    <div>
+    <strong>Mert Akın</strong>
+    <small>Sınav yeri hakkında soru</small>
+    </div>
+    </div>
+    <time>Pzt</time>
+  </button>
+    </div>
+  <div class="message-detail">
+  <div class="message-person">
+    <div class="person-cell">
+    <div class="avatar avatar-lilac">AD</div>
+    <div>
+    <strong>Ayşe Demir</strong>
+    <small>Kursiyer · B sınıfı</small>
+    </div>
+    </div>
+    </div>
+  <div class="message-bubble">
+  <small>BUGÜN, 09:32</small>
+  <p>Merhaba, cuma günü için planlanan direksiyon dersimin saatini öğleden sonraya alma şansımız var mı?</p>
+  </div>
+  <div class="message-reply">
+  <textarea placeholder="Yanıtınızı yazın...">
+  </textarea>
+  <div>
+  <button class="button button-secondary">Dosya ekle</button>
+  <button class="button button-primary" id="sendMessage">Yanıtı gönder →</button>
+  </div>
+  </div>
+  </div>
+  </section>
+    </div>
+  <div class="module-view" id="msg-out">
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Giden mesajlar</h2>
+    <p>Kursiyer ve eğitmenlere gönderilen mesajlar</p>
+    </div>
+    </div>
+    <div class="table-scroll">
+    <table>
+    <thead>
+    <tr>
+    <th>ALICI</th>
+    <th>KONU</th>
+    <th>TARİH</th>
+    <th>TÜR</th>
+    <th>DURUM</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-lilac">KY</div>
+    <div>
+    <strong>Kerem Yıldız</strong>
+    <small>Kursiyer</small>
+    </div>
+    </div>
+    </td>
+    <td>Eksik ödeme hatırlatması</td>
+    <td>04 Kas 2026</td>
+    <td>Kişiye özel</td>
+    <td>
+    <span class="status status-active">Gönderildi</span>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-sand">MY</div>
+    <div>
+    <strong>Mehmet Yılmaz</strong>
+    <small>Eğitmen</small>
+    </div>
+    </div>
+    </td>
+    <td>Haftalık ders programı</td>
+    <td>03 Kas 2026</td>
+    <td>Eğitmen grubu</td>
+    <td>
+    <span class="status status-active">Gönderildi</span>
+    </td>
+    </tr>
+    </tbody>
+    </table>
+    </div>
+    </article>
+    </div>
+  <div class="module-view" id="msg-notifications">
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Bildirim kutusu</h2>
+    <p>Ödeme, ders ve sınav duyurularını görüntüleyin</p>
+    </div>
+    </div>
+    <div class="filter-row">
+  <select class="field notification-filter" id="notificationTypeFilter">
+  <option value="">Tüm bildirim türleri</option>
+  <option value="Genel duyuru">Genel duyuru</option>
+  <option value="Ödeme hatırlatması">Ödeme hatırlatması</option>
+  <option value="Ders duyurusu">Ders duyurusu</option>
+  <option value="Sınav duyurusu">Sınav duyurusu</option>
+  </select>
+  <select class="field notification-filter" id="notificationRecipientFilter">
+  <option value="">Tüm alıcılar</option>
+  <option value="Kişiye özel">Kişiye özel</option>
+  <option value="Tüm kursiyerler">Tüm kursiyerler</option>
+  <option value="Tüm eğitmenler">Tüm eğitmenler</option>
+  </select>
+  <button class="button button-primary" data-open-form="Yeni bildirim oluştur">＋ Bildirim oluştur</button>
+  </div>
+    <div class="table-scroll">
+    <table>
+    <thead>
+    <tr>
+    <th>BİLDİRİM</th>
+    <th>ALICI</th>
+    <th>TARİH</th>
+    <th>DURUM</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>Direksiyon sınavı yeri açıklandı</td>
+    <td>5 kursiyer</td>
+    <td>04 Kas 2026</td>
+    <td>
+    <span class="status status-active">Gönderildi</span>
+    </td>
+    </tr>
+    <tr>
+    <td>Kasım taksit ödeme hatırlatması</td>
+    <td>18 kursiyer</td>
+    <td>03 Kas 2026</td>
+    <td>
+    <span class="status status-active">Gönderildi</span>
+    </td>
+    </tr>
+    </tbody>
+    </table>
+    </div>
+    </article>
+    </div>
+  </template>
+</body>
+</html>

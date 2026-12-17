@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kursiyerler — Rota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="module.css">
+  <link rel="stylesheet" href="ui-actions.css">
+  <link rel="stylesheet" href="kursiyerler.css">
+  <script src="page-shell.js" defer></script>
+  <script src="page-content-common.js" defer></script>
+  <script src="kursiyerler.js" defer></script>
+  <script src="page-content.js" defer></script>
+  <script src="ui-actions.js" defer></script>
+</head>
+<body data-page="kursiyerler">
+  <template id="pageContentTemplate">
+<section class="stat-grid">
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Toplam kursiyer</span>
+    <span class="stat-icon icon-blue">♙</span>
+    </div>
+    <div class="stat-value">248</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 12,8%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Aktif eğitimde</span>
+    <span class="stat-icon icon-green">▣</span>
+    </div>
+    <div class="stat-value">186</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 6,4%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Bu ay yeni kayıt</span>
+    <span class="stat-icon icon-peach">＋</span>
+    </div>
+    <div class="stat-value">24</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 18,2%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Ödeme bekleyen</span>
+    <span class="stat-icon icon-yellow">◷</span>
+    </div>
+    <div class="stat-value">18</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">₺46.800</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    </section>
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Kursiyer listesi</h2>
+    <p>Tüm kayıtlar · Son güncelleme bugün</p>
+    </div>
+    </div>
+    <div class="filter-row">
+  <input class="field" placeholder="İsim, telefon veya e-posta ara">
+  <select class="field">
+  <option>Tüm ehliyet sınıfları</option>
+  <option>M sınıfı</option><option>A1 sınıfı</option><option>A2 sınıfı</option><option>A sınıfı</option>
+  <option>B1 sınıfı</option><option>B sınıfı</option><option>BE sınıfı</option>
+  <option>C1 sınıfı</option><option>C1E sınıfı</option><option>C sınıfı</option><option>CE sınıfı</option>
+  <option>D1 sınıfı</option><option>D1E sınıfı</option><option>D sınıfı</option><option>DE sınıfı</option>
+  <option>F sınıfı</option><option>G sınıfı</option>
+  </select>
+  <select class="field">
+  <option>Tüm durumlar</option>
+  <option>Yeni kayıt</option>
+  <option>Teorik eğitimde</option>
+  <option>Direksiyon eğitiminde</option>
+  <option>Sınav aşamasında</option>
+  <option>Tamamlandı</option>
+  <option>Ayrıldı</option>
+  </select>
+  </div>
+    <div class="table-scroll">
+    <table>
+    <thead>
+    <tr>
+    <th>KURSİYER</th>
+    <th>TELEFON</th>
+    <th>SINIF</th>
+    <th>KAYIT TARİHİ</th>
+    <th>EĞİTİM DURUMU</th>
+    <th>ÖDEME</th>
+    <th>
+    </th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-lilac">AD</div>
+    <div>
+    <strong>Ayşe Demir</strong>
+    <small>ayse.demir@email.com</small>
+    </div>
+    </div>
+    </td>
+    <td>0532 411 28 90</td>
+    <td>
+    <span class="license-tag">B</span>
+    </td>
+    <td>04 Kas 2026</td>
+    <td>
+    <span class="status status-active">Aktif</span>
+    </td>
+    <td>
+    <span class="status status-active">Ödendi</span>
+    </td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-sand">KY</div>
+    <div>
+    <strong>Kerem Yıldız</strong>
+    <small>kerem.yildiz@email.com</small>
+    </div>
+    </div>
+    </td>
+    <td>0551 208 14 62</td>
+    <td>
+    <span class="license-tag">B</span>
+    </td>
+    <td>03 Kas 2026</td>
+    <td>
+    <span class="status status-pending">Eğitimde</span>
+    </td>
+    <td>
+    <span class="status status-pending">Taksitli</span>
+    </td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-sky">SA</div>
+    <div>
+    <strong>Selin Aksoy</strong>
+    <small>selin.aksoy@email.com</small>
+    </div>
+    </div>
+    </td>
+    <td>0544 321 97 10</td>
+    <td>
+    <span class="license-tag">A2</span>
+    </td>
+    <td>02 Kas 2026</td>
+    <td>
+    <span class="status status-active">Aktif</span>
+    </td>
+    <td>
+    <span class="status status-active">Ödendi</span>
+    </td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-rose">EÇ</div>
+    <div>
+    <strong>Emir Çelik</strong>
+    <small>emir.celik@email.com</small>
+    </div>
+    </div>
+    </td>
+    <td>0505 612 43 77</td>
+    <td>
+    <span class="license-tag">B</span>
+    </td>
+    <td>01 Kas 2026</td>
+    <td>
+    <span class="status status-pending">Teorik eğitim</span>
+    </td>
+    <td>
+    <span class="status status-pending">Bekliyor</span>
+    </td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    </tbody>
+    </table>
+    </div>
+    </article>
+  </template>
+</body>
+</html>

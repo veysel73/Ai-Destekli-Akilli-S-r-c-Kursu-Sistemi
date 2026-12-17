@@ -1,0 +1,251 @@
+body:has(.login-layout) {
+  background:#f4f5f2
+}
+.login-layout {
+  min-height:100vh;
+  display:grid;
+  grid-template-columns:minmax(390px, .92fr) 1.08fr;
+  background:#fff
+}
+.login-story {
+  min-height:100vh;
+  background:#f1f4f0;
+  padding:37px clamp(35px,7vw,100px) 26px;
+  display:flex;
+  flex-direction:column;
+  position:relative;
+  overflow:hidden
+}
+.login-story:after {
+  content:'';
+  position:absolute;
+  width:410px;
+  height:410px;
+  border:1px solid #dfe7df;
+  border-radius:50%;
+  bottom:75px;
+  right:-205px;
+  box-shadow:0 0 0 45px #f1f4f0,0 0 0 46px #e3eae3,0 0 0 92px #f1f4f0,0 0 0 93px #e3eae3;
+  pointer-events:none
+}
+.login-story .brand {
+  padding:0;
+  position:relative;
+  z-index:1
+}
+.story-copy {
+  margin:auto 0;
+  position:relative;
+  z-index:1;
+  padding:38px 0
+}
+.story-copy h1 {
+  font:700 clamp(37px,4.2vw,58px)/1.14 'Manrope',sans-serif;
+  letter-spacing:-2.5px;
+  margin:17px 0;
+  color:#26352d
+}
+.story-copy h1 em {
+  font-style:normal;
+  color:#438368
+}
+.story-copy p {
+  max-width:380px;
+  font-size:14px;
+  line-height:1.8;
+  color:#7b8780
+}
+.story-stats {
+  display:flex;
+  gap:42px;
+  position:relative;
+  z-index:1
+}
+.story-stats div {
+  display:grid;
+  gap:4px
+}
+.story-stats strong {
+  font:700 21px 'Manrope',sans-serif;
+  color:#34483b
+}
+.story-stats span {
+  font-size:10px;
+  color:#87928a
+}
+.story-bottom {
+  display:flex;
+  justify-content:space-between;
+  margin-top:65px;
+  font-size:9px;
+  color:#8d9790
+}
+.login-side {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:45px 30px
+}
+.login-card {
+  width:min(390px,100%)
+}
+.login-card h2 {
+  font:700 26px 'Manrope',sans-serif;
+  letter-spacing:-.7px;
+  margin:10px 0 5px
+}
+.login-intro {
+  font-size:12px;
+  color:#87918a;
+  margin:0 0 27px
+}
+.login-card form>label {
+  display:grid;
+  gap:7px;
+  font-size:10px;
+  font-weight:600;
+  color:#566159;
+  margin-bottom:17px
+}
+.login-card .field {
+  height:42px;
+  font-size:12px
+}
+.password-field {
+  position:relative
+}
+.password-field input {
+  width:100%;
+  padding-right:60px
+}
+.password-field button {
+  position:absolute;
+  right:11px;
+  top:12px;
+  border:0;
+  background:none;
+  color:#658373;
+  font-size:10px
+}
+.login-options {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:0 0 22px
+}
+.remember {
+  display:flex;
+  align-items:center;
+  gap:6px;
+  font-size:10px;
+  color:#68736b
+}
+.remember input {
+  accent-color:#37785e
+}
+.login-options .text-link {
+  background:none;
+  border:0;
+  font-size:10px
+}
+.login-submit {
+  width:100%;
+  height:42px;
+  justify-content:center;
+  font-size:12px
+}
+.login-submit span {
+  margin-left:auto;
+  font-size:16px
+}
+.login-note {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  color:#9aa29c;
+  font-size:9px;
+  margin-top:18px
+}
+.login-note span {
+  color:#56826a
+}
+.login-foot {
+  font-size:10px;
+  color:#909a93;
+  margin-top:45px
+}
+.login-foot a {
+  color:#39785f;
+  text-decoration:none;
+  margin-left:4px
+}
+.login-toast {
+  font-size:10px;
+  color:#a65f4d;
+  text-align:center;
+  margin-top:12px;
+  min-height:14px
+}
+@media(max-width:760px) {
+  .login-layout {
+  grid-template-columns:1fr
+}
+.login-story {
+  min-height:260px;
+  padding:24px 25px
+}
+.login-story .brand {
+  height:40px
+}
+.story-copy {
+  margin:25px 0 10px;
+  padding:0
+}
+.story-copy h1 {
+  font-size:34px;
+  letter-spacing:-1.3px
+}
+.story-copy p {
+  font-size:11px;
+  margin-bottom:0
+}
+.story-stats,.story-bottom {
+  display:none
+}
+.login-story:after {
+  width:240px;
+  height:240px;
+  right:-150px;
+  bottom:-125px
+}
+.login-side {
+  padding:35px 24px
+}
+.login-card {
+  width:min(390px,100%)
+}
+.login-foot {
+  margin-top:32px;
+  text-align:center
+}
+
+}
+@media(max-height:650px) and (min-width:761px) {
+  .story-copy {
+  padding:20px 0
+}
+.story-bottom {
+  margin-top:25px
+}
+.login-side {
+  padding-top:24px;
+  padding-bottom:24px
+}
+.login-foot {
+  margin-top:25px
+}
+
+}
+

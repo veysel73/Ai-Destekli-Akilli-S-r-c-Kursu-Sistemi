@@ -1,0 +1,101 @@
+body[data-page="ayarlar"] .settings-layout  {
+   align-items: start;
+
+}
+
+body[data-page="ayarlar"] .theme-setting {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+body[data-page="ayarlar"] .theme-setting span {
+  display: grid;
+  gap: 5px;
+}
+
+body[data-page="ayarlar"] .theme-setting strong { color: var(--ink); }
+body[data-page="ayarlar"] .theme-setting small { color: var(--muted); }
+body[data-page="ayarlar"] .theme-setting select { width: min(240px, 45%); }
+
+body[data-page="ayarlar"] .theme-preview {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 10px;
+  height: 150px;
+  margin-top: 20px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--canvas);
+}
+
+body[data-page="ayarlar"] .theme-preview-sidebar,
+body[data-page="ayarlar"] .theme-preview-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+}
+
+body[data-page="ayarlar"] .theme-preview-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px;
+}
+
+body[data-page="ayarlar"] .theme-preview-card span {
+  height: 14px;
+  border-radius: 5px;
+  background: var(--line);
+}
+
+@media (max-width: 760px)  {
+
+  body[data-page="ayarlar"] .stat-grid  {
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+
+}
+
+
+}
+
+body[data-page="ayarlar"] .form-dialog.user-settings-form-dialog {
+  box-sizing: border-box;
+  width: min(680px, calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+body[data-page="ayarlar"] .user-settings-form .dialog-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+body[data-page="ayarlar"] .user-settings-form .dialog-fields label {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px;
+  min-width: 0;
+}
+
+body[data-page="ayarlar"] .user-settings-form .dialog-fields .field {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+}
+
+body[data-page="ayarlar"] .user-settings-form .dialog-actions,
+body[data-page="ayarlar"] .user-settings-form .form-actions,
+body[data-page="ayarlar"] .user-settings-form .dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

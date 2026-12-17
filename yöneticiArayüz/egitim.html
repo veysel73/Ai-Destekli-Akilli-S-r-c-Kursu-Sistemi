@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Eğitim &amp; Sınav — Rota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="module.css">
+  <link rel="stylesheet" href="ui-actions.css">
+  <link rel="stylesheet" href="egitim.css">
+  <script src="page-shell.js" defer></script>
+  <script src="page-content-common.js" defer></script>
+  <script src="egitim.js" defer></script>
+  <script src="page-content.js" defer></script>
+  <script src="ui-actions.js" defer></script>
+</head>
+<body data-page="egitim">
+  <template id="pageContentTemplate">
+<div class="subnav-tabs education-tabs">
+  <button class="selected" data-tab="edu-content">Eğitim içerikleri</button>
+  <button data-tab="edu-questions">Soru havuzu</button>
+  <button data-tab="edu-exams">Deneme sınavları</button>
+  <button data-tab="edu-ai">Yapay zekâ soru üretimi</button>
+  </div>
+  <div class="module-view selected" id="edu-content">
+  <section class="stat-grid">
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Yayınlanan içerik</span>
+    <span class="stat-icon icon-blue">▤</span>
+    </div>
+    <div class="stat-value">36</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">4 kategori</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Soru havuzu</span>
+    <span class="stat-icon icon-green">?</span>
+    </div>
+    <div class="stat-value">428</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">12 konu</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Deneme sınavı</span>
+    <span class="stat-icon icon-peach">▣</span>
+    </div>
+    <div class="stat-value">8</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">3 taslak</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Onay bekleyen</span>
+    <span class="stat-icon icon-yellow">◷</span>
+    </div>
+    <div class="stat-value">12</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">Yapay zekâ</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    </section>
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Eğitim içerikleri</h2>
+    <p>Kursiyerlerin erişebildiği ders materyalleri</p>
+    </div>
+    </div>
+    <div class="content-cards">
+    <article class="content-card">
+  <span class="stat-icon icon-blue">▧</span>
+  <strong>Trafik ve çevre bilgisi</strong>
+  <small>12 içerik · Son güncelleme 2 gün önce</small>
+  <button class="text-link">İçerikleri görüntüle →</button>
+  </article>
+    <article class="content-card">
+  <span class="stat-icon icon-peach">＋</span>
+  <strong>İlk yardım</strong>
+  <small>8 içerik · Son güncelleme 1 hafta önce</small>
+  <button class="text-link">İçerikleri görüntüle →</button>
+  </article>
+    <article class="content-card">
+  <span class="stat-icon icon-yellow">⚙</span>
+  <strong>Araç tekniği</strong>
+  <small>9 içerik · Son güncelleme 3 gün önce</small>
+  <button class="text-link">İçerikleri görüntüle →</button>
+  </article>
+    <article class="content-card">
+  <span class="stat-icon icon-green">▣</span>
+  <strong>Trafik adabı</strong>
+  <small>7 içerik · Son güncelleme 5 gün önce</small>
+  <button class="text-link">İçerikleri görüntüle →</button>
+  </article>
+    </div>
+  <div class="note-card">Yapay zekâ tarafından oluşturulan sorular, yayınlanmadan önce yönetici onayına gönderilir.</div>
+    </article>
+    </div>
+  <div class="module-view" id="edu-questions">
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Soru havuzu</h2>
+    <p>Konu, sınıf ve zorluk seviyesine göre sorular</p>
+    </div>
+    </div>
+    <div class="filter-row">
+  <input class="field" placeholder="Soru veya konu ara">
+  <select class="field" aria-label="Soru kategorisine göre filtrele">
+  <option value="">Tüm kategoriler</option>
+  <option>Trafik ve çevre</option>
+  <option>İlk yardım</option>
+  <option>Araç tekniği</option>
+  <option>Trafik adabı</option>
+  <option>Trafik mevzuatı</option>
+  <option>Sınav hazırlığı</option>
+  </select>
+  <button class="button button-primary" data-open-form="Soru ekle">＋ Soru ekle</button>
+  </div>
+    <div class="table-scroll">
+    <table>
+    <thead>
+    <tr>
+    <th>SORU / KONU</th>
+    <th>KATEGORİ</th>
+    <th>ZORLUK</th>
+    <th>SEÇENEK</th>
+    <th>DOĞRU CEVAP</th>
+    <th>
+    </th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>Geçiş üstünlüğü hangi araçlara aittir?</td>
+    <td>Trafik kuralları</td>
+    <td>Kolay</td>
+    <td>4 seçenek</td>
+    <td>B</td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    <tr>
+    <td>Temel yaşam desteğinde ilk adım nedir?</td>
+    <td>İlk yardım</td>
+    <td>Orta</td>
+    <td>4 seçenek</td>
+    <td>C</td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    <tr>
+    <td>Takip mesafesi nasıl hesaplanır?</td>
+    <td>Trafik bilgisi</td>
+    <td>Kolay</td>
+    <td>4 seçenek</td>
+    <td>A</td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    </tbody>
+    </table>
+    </div>
+    </article>
+    </div>
+  <div class="module-view" id="edu-exams">
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Deneme sınavları</h2>
+    <p>Sınav oluşturun, soruları seçin ve kursiyerlere yayınlayın</p>
+    </div>
+    <button class="button button-secondary" type="button" data-open-form="Soru ekle">＋ Soru oluştur</button>
+    </div>
+    <div class="filter-row">
+  <input class="field" id="examTitle" placeholder="Sınav adı" maxlength="240" required>
+  <select class="field" id="examTopic" aria-label="Sınav konusu"><option value="">Tüm konular</option></select>
+  <input class="field" id="examQuestionCount" placeholder="Soru sayısı" type="number" min="1" max="100" value="10" required>
+  <input class="field" id="examDuration" placeholder="Süre (dk)" type="number" min="1" max="600" value="45" required>
+  <select class="field" id="examDifficulty" aria-label="Zorluk seviyesi"><option value="">Tüm zorluklar</option><option>Kolay</option><option>Orta</option><option>Zor</option></select>
+  </div>
+  <div class="exam-builder">
+  <div class="panel-heading"><div><strong>Sınav soruları</strong><p id="examSelectionHint">Konu ve zorluk seçin, ardından sınava ekleyeceğiniz soruları işaretleyin.</p></div><span id="examQuestionSelectionCount">0 / 10 soru</span></div>
+  <div id="examQuestionList" class="exam-question-list"><p class="detail-empty">Soru havuzunu yüklemek için Deneme sınavları sekmesini açın.</p></div>
+  <button class="button button-primary" id="buildExamButton" type="button">Seçilen sorulardan sınav oluştur</button>
+  <div class="exam-list-wrap"><h3>Deneme sınavı taslakları</h3><div id="examList" class="exam-list"><p class="detail-empty">Kayıtlı deneme sınavı yok.</p></div></div>
+  </div>
+    </article>
+    </div>
+  <div class="module-view" id="edu-ai">
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Yapay zekâ ile soru üret</h2>
+    <p>Üretilen sorular onaylanmadan soru havuzuna eklenmez</p>
+    </div>
+    </div>
+    <div class="filter-row">
+  <select class="field">
+  <option>Konu seçin</option>
+  <option>Trafik ve çevre bilgisi</option>
+  <option>İlk yardım</option>
+  <option>Araç tekniği</option>
+  </select>
+  <select class="field">
+  <option>Zorluk seviyesi</option>
+  <option>Kolay</option>
+  <option>Orta</option>
+  <option>Zor</option>
+  </select>
+  <input class="field" type="number" value="5" min="1" max="20">
+  <button class="button button-primary" id="generateQuestions">Soruları üret</button>
+  </div>
+  <div id="generatedQuestions" class="generated-questions">
+  <div class="question-review">
+  <div>
+  <span class="status status-pending">Yönetici onayı gerekli</span>
+  <h3>Trafik ışıkları ve geçiş kuralları</h3>
+  <p>Kırmızı ışıkta bekleyen bir sürücü, hangi durumda hareket edebilir?</p>
+  <label>
+  <input type="radio" name="answer1"> A) Yol boşsa hemen geçebilir</label>
+  <label>
+  <input type="radio" name="answer1"> B) Yalnızca ışık yeşile döndüğünde</label>
+  <label>
+  <input type="radio" name="answer1"> C) Arkadan korna çalınırsa</label>
+  </div>
+  <button class="button button-secondary review-approve">Onayla ve havuza ekle</button>
+  </div>
+  </div>
+    </article>
+    </div>
+  </template>
+</body>
+</html>

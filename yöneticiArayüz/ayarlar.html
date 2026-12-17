@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ayarlar — Rota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="module.css">
+  <link rel="stylesheet" href="ui-actions.css">
+  <link rel="stylesheet" href="ayarlar.css">
+  <script src="page-shell.js" defer></script>
+  <script src="page-content-common.js" defer></script>
+  <script src="ayarlar.js" defer></script>
+  <script src="page-content.js" defer></script>
+  <script src="ui-actions.js" defer></script>
+</head>
+<body data-page="ayarlar">
+  <template id="pageContentTemplate">
+<div class="settings-layout">
+  <nav class="settings-nav">
+  <button class="selected" data-setting="profile">Yönetici profili</button>
+  <button data-setting="users">Kullanıcılar ve roller</button>
+  <button data-setting="notifications">Bildirim ayarları</button>
+  <button data-setting="system">Sistem ayarları</button>
+  <button data-setting="appearance">Görünüm ve tema</button>
+  </nav>
+  <div class="settings-content">
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Yönetici profili</h2>
+    <p>Hesap bilgileriniz ve iletişim tercihleriniz</p>
+    </div>
+    </div>
+    <div class="profile-edit">
+  <div class="avatar avatar-admin">EA</div>
+  <button class="text-link">Fotoğrafı değiştir</button>
+  </div>
+  <div class="form-grid">
+  <label>Ad soyad<input class="field" value="Emre Aydın">
+  </label>
+  <label>E-posta adresi<input class="field" value="emre@rotakurs.com">
+  </label>
+  <label>Telefon numarası<input class="field" value="0532 000 00 00">
+  </label>
+  <label>Görev<input class="field" value="Kurs yöneticisi">
+  </label>
+  </div>
+  <div class="settings-footer">
+  <button class="button button-primary" id="saveSettings">Değişiklikleri kaydet</button>
+  </div>
+    </article>
+    </div>
+  </div>
+  </template>
+</body>
+</html>

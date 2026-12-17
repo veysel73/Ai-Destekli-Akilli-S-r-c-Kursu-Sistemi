@@ -30,3 +30,8 @@ Thumbs.db
 
 # Large generated APK
 hocaMobilEkran/Rota_Egitmen_Uygulamasi.apk
+
+# .NET generated files
+**/bin/
+**/obj/
+*.log

@@ -1,0 +1,241 @@
+.calendar-day .week-row>div[hidden],.calendar-day .week-head>div[hidden] {
+  display:none
+}
+.month-grid {
+  min-width:560px
+}
+.month-weekdays,.month-days {
+  display:grid;
+  grid-template-columns:repeat(7,minmax(0,1fr))
+}
+.month-weekdays span {
+  text-align:center;
+  padding:9px;
+  color:#7d8981;
+  font-size:9px;
+  border-bottom:1px solid #e9ece9
+}
+.month-cell {
+  height:72px;
+  border-right:1px solid #edf0ed;
+  border-bottom:1px solid #edf0ed;
+  padding:6px;
+  display:grid;
+  align-content:start;
+  gap:5px
+}
+.month-cell>b {
+  font-size:10px;
+  color:#59665d
+}
+.month-cell small {
+  font-size:8px;
+  line-height:1.35;
+  color:#39765e;
+  background:#eef5f0;
+  padding:4px;
+  border-radius:3px
+}
+.month-cell.outside-month {
+  background:#fafbfa
+}
+.month-cell.outside-month>b {
+  color:#c1c7c2
+}
+.floating-menu {
+  position:absolute;
+  right:120px;
+  top:52px;
+  z-index:8;
+  width:255px;
+  background:#fff;
+  border:1px solid #e7eae7;
+  border-radius:7px;
+  padding:13px;
+  box-shadow:0 12px 30px #263a311f
+}
+.floating-menu strong {
+  font:600 12px 'Manrope',sans-serif
+}
+.floating-menu p {
+  font-size:9px;
+  line-height:1.5;
+  color:#758078;
+  padding:8px 0;
+  margin:0;
+  border-bottom:1px solid #eff1ef
+}
+.floating-menu a {
+  display:block;
+  padding-top:10px;
+  font-size:10px;
+  color:#39765e;
+  text-decoration:none
+}
+.own-message {
+  align-self:flex-end;
+  background:#eef5f0;
+  border-color:#e0ebe2;
+  margin-top:10px
+}
+.report-card.selected {
+  border-color:#82a990;
+  background:#f5f9f5
+}
+.calendar-month {
+  overflow:auto
+}
+.form-dialog input[type=file] {
+  padding-top:7px
+}
+.form-dialog.question-form-dialog {
+  box-sizing:border-box;
+  width:min(760px,calc(100vw - 32px));
+  max-width:calc(100vw - 32px);
+  max-height:90vh;
+  overflow-y:auto;
+  padding:24px
+}
+.question-form .dialog-fields {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:14px;
+  margin-top:20px
+}
+.question-form .dialog-fields label {
+  display:grid;
+  gap:6px;
+  width:100%;
+  color:#65716a;
+  font-size:13px;
+  font-weight:600
+}
+.question-form .dialog-fields .field {
+  box-sizing:border-box;
+  width:100%;
+  min-height:42px
+}
+.question-form .dialog-fields textarea.field {
+  min-height:104px;
+  resize:vertical
+}
+.request-reason {
+  display:block;
+  grid-column:2/-1;
+  color:#8c7663;
+  font-size:9px
+}
+.profile-mini .logout-link {
+  margin-left:auto;
+  font-size:9px;
+  color:#8a958e;
+  text-decoration:none
+}
+.profile-mini .logout-link:hover {
+  color:#36745c
+}
+
+.detail-tabs [data-course-detail-tab] {
+  cursor:pointer;
+  padding:7px 8px;
+  border-radius:5px
+}
+.detail-tabs [data-course-detail-tab].selected {
+  background:#eef5f0
+}
+.detail-empty {
+  grid-column:1/-1;
+  margin:0;
+  padding:18px 0;
+  color:#7d8981;
+  font-size:10px
+}
+.detail-related {
+  grid-column:1/-1;
+  padding:10px;
+  border:1px solid #e9eeea;
+  border-radius:6px;
+  background:#fbfcfb
+}
+.detail-related>strong {
+  display:block;
+  margin-bottom:8px;
+  font-size:10px;
+  color:#45534a
+}
+.detail-related>div {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:4px 0;
+  border-top:1px solid #edf0ed
+}
+.detail-related small {
+  font-size:9px;
+  color:#89948d
+}
+.detail-related span {
+  font-size:9px;
+  color:#4c5a50;
+  text-align:right
+}
+
+.week-head,.week-row {
+  grid-template-columns:52px repeat(7,minmax(95px,1fr))
+}
+
+.filter-empty {
+  padding:16px 10px;
+  color:#8a948d;
+  font-size:11px;
+  text-align:center;
+  border-top:1px solid #edf0ed
+}
+
+@media(max-width:580px) {
+  .floating-menu {
+  position:fixed;
+  top:55px;
+  right:12px;
+  width:min(280px,calc(100vw - 24px))
+}
+.month-grid {
+  min-width:500px
+}
+.month-cell {
+  height:58px;
+  padding:4px
+}
+.month-cell small {
+  font-size:7px
+}
+
+}
+
+@media print {
+  .sidebar,.topbar,.welcome-actions,.module-tabs,.filter-row,.row-more,.row-menu,.text-link,.page-footer,.button {
+  display:none!important
+}
+.main-content {
+  margin:0!important
+}
+.page-wrap {
+  max-width:none!important;
+  padding:0!important
+}
+.panel,.stat-card {
+  break-inside:avoid;
+  border-color:#d8ddd8!important
+}
+.module-view {
+  display:block!important
+}
+.module-view:not(.selected) {
+  display:none!important
+}
+body {
+  background:#fff!important
+}
+
+}
+

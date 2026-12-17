@@ -1,0 +1,235 @@
+body[data-page="mesajlar"] .messages-layout  {
+   min-width: 0;
+
+}
+
+body[data-page="mesajlar"] .inbox-type-filter {
+  width: 100%;
+  margin: 0 0 10px;
+}
+
+body[data-page="mesajlar"] .inbox-directory-empty {
+  padding: 18px 10px;
+  color: var(--text-muted, #849087);
+  font-size: 12px;
+  text-align: center;
+}
+
+body[data-page="mesajlar"] .module-tabs {
+  display: flex;
+  gap: 6px;
+  margin: 0 0 16px;
+  overflow-x: auto;
+  border-bottom: 1px solid #e6eae6;
+}
+
+body[data-page="mesajlar"] .module-tabs button {
+  padding: 10px 14px;
+  white-space: nowrap;
+  color: #78847c;
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+}
+
+body[data-page="mesajlar"] .module-tabs button.selected {
+  color: #317b66;
+  border-bottom-color: #317b66;
+  font-weight: 600;
+}
+
+body[data-page="mesajlar"] #pageContent > .module-view {
+  display: none;
+}
+
+body[data-page="mesajlar"] #pageContent > .module-view.selected {
+  display: block;
+}
+
+body[data-page="mesajlar"] .form-dialog.message-create-form-dialog {
+  width: min(720px, calc(100vw - 32px));
+  max-height: min(90vh, 900px);
+  overflow-y: auto;
+}
+
+body[data-page="mesajlar"] .message-create-form .dialog-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  grid-template-areas:
+    "recipient-type recipient-type"
+    "recipient-picker subject"
+    "recipient-picker body";
+  align-items: start;
+  gap: 14px 18px;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-recipient-type { grid-area: recipient-type; }
+body[data-page="mesajlar"] .message-create-form .message-recipient-picker { grid-area: recipient-picker; }
+body[data-page="mesajlar"] .message-create-form .message-subject { grid-area: subject; }
+body[data-page="mesajlar"] .message-create-form .message-body { grid-area: body; }
+body[data-page="mesajlar"] .message-create-form .message-send-type { display: none !important; }
+
+body[data-page="mesajlar"] .message-create-form .message-body textarea {
+  min-height: 170px;
+  resize: vertical;
+}
+
+body[data-page="mesajlar"] .message-create-form .dialog-actions,
+body[data-page="mesajlar"] .message-create-form .form-actions,
+body[data-page="mesajlar"] .message-create-form .dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+body[data-page="mesajlar"] .message-create-form .dialog-fields label {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px;
+  min-width: 0;
+  color: var(--text-secondary, #5d6961);
+  font-size: 13px;
+}
+
+body[data-page="mesajlar"] .message-create-form .dialog-fields label[hidden] {
+  display: none !important;
+}
+
+body[data-page="mesajlar"] .message-create-form .dialog-fields .field {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-scope-help {
+  color: var(--text-muted, #849087);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-recipient-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-recipient-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  max-height: 240px;
+  overflow: auto;
+  padding: 0;
+  border: 1px solid var(--border, #e1e8e3);
+  border-radius: 8px;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-recipient-state {
+  padding: 18px 14px;
+  color: var(--text-muted, #849087);
+  font-size: 13px;
+  text-align: center;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-recipient-list label {
+  display: grid;
+  grid-template-columns: 40px 1fr 24px;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border, #e1e8e3);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-recipient-list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-recipient-list-heading strong {
+  font-size: 13px;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-recipient-list-heading strong span {
+  margin-left: 7px;
+  color: #34745d;
+  font-size: 11px;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-recipient-avatar {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 50%;
+  background: #eaf1f2;
+  color: #567d87;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-recipient-detail {
+  display: grid;
+  gap: 3px;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-recipient-detail small {
+  color: var(--text-muted, #849087);
+  font-size: 11px;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-recipient-chips {
+  display: none;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-recipient-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 9px;
+  border: 1px solid var(--border, #e1e8e3);
+  border-radius: 999px;
+  color: var(--text-primary, #26322b);
+  background: #f4f8f5;
+  font-size: 12px;
+}
+
+body[data-page="mesajlar"] .message-create-form .message-recipient-chip button {
+  border: 0;
+  padding: 0;
+  color: var(--text-muted, #758078);
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+}
+
+@media (max-width: 760px)  {
+
+  body[data-page="mesajlar"] .message-create-form .dialog-fields {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "recipient-type"
+      "recipient-picker"
+      "subject"
+      "body";
+  }
+
+  body[data-page="mesajlar"] .stat-grid  {
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+
+}
+
+
+}
+

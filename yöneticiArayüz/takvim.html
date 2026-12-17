@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ders Programı — Rota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="module.css">
+  <link rel="stylesheet" href="ui-actions.css">
+  <link rel="stylesheet" href="takvim.css">
+  <script src="page-shell.js" defer></script>
+  <script src="page-content-common.js" defer></script>
+  <script src="takvim.js" defer></script>
+  <script src="page-content.js" defer></script>
+  <script src="ui-actions.js" defer></script>
+</head>
+<body data-page="takvim">
+  <template id="pageContentTemplate">
+<div class="panel calendar-toolbar">
+  <div class="calendar-switch">
+  <button class="button button-secondary">←</button>
+  <strong>3 – 9 Kasım 2026</strong>
+  <button class="button button-secondary">→</button>
+  <button class="button button-secondary">Bugün</button>
+  </div>
+  <div class="filter-row">
+  <select class="field">
+  <option value="">Tüm eğitmenler</option>
+  </select>
+  <select class="field">
+  <option value="">Tüm kursiyerler</option>
+  </select>
+  <select class="field">
+  <option value="">Tüm araçlar</option>
+  </select>
+  <div class="view-switch">
+  <button class="selected">Hafta</button>
+  <button>Gün</button>
+  <button>Ay</button>
+  </div>
+  </div>
+  </div>
+  <section class="week-grid panel">
+  <div class="week-head">
+  <span>
+  </span>
+    <div class="">Pzt 3</div>
+    <div class="">Sal 4</div>
+    <div class="current-day">Çar 5</div>
+    <div class="">Per 6</div>
+    <div class="">Cum 7</div>
+    <div class="">Cmt 8</div>
+    </div>
+    <div class="week-row">
+  <time>09:00</time>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    <div class="calendar-event event-2">
+  <strong>Zeynep Arslan</strong>
+  <small>Burak Şen · 34 MNR 42 · Planlandı</small>
+  <button class="event-detail">Ders detayları</button>
+  </div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    </div>
+    <div class="week-row">
+  <time>10:00</time>
+    <div>
+    <div class="calendar-event event-1">
+  <strong>Can Özdemir</strong>
+  <small>Selin Kaya · 34 RTA 08 · Planlandı</small>
+  <button class="event-detail">Ders detayları</button>
+  </div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    </div>
+    <div class="week-row">
+  <time>11:00</time>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    </div>
+    <div class="week-row">
+  <time>12:00</time>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    <div class="calendar-event event-1">
+  <strong>Kerem Yıldız</strong>
+  <small>Selin Kaya · 34 RTA 08 · Planlandı</small>
+  <button class="event-detail">Ders detayları</button>
+  </div>
+    </div>
+    <div>
+    </div>
+    </div>
+    <div class="week-row">
+  <time>13:00</time>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    </div>
+    <div class="week-row">
+  <time>14:00</time>
+    <div>
+    </div>
+    <div>
+    <div class="calendar-event event-0">
+  <strong>Zeynep Arslan</strong>
+  <small>Mehmet Yılmaz · 34 ABC 123 · Planlandı</small>
+  <button class="event-detail">Ders detayları</button>
+  </div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    </div>
+    <div class="week-row">
+  <time>15:00</time>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    </div>
+    <div class="week-row">
+  <time>16:00</time>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    <div>
+    </div>
+    </div>
+    </section>
+  <div class="note-card">Atama kontrolü: bir eğitmen veya araç aynı tarih ve saat aralığında yalnızca bir derste kullanılabilir. Ders oluştururken sistem çakışan atamaları bildirir.</div>
+  </template>
+</body>
+</html>

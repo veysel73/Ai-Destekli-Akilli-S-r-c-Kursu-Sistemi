@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Eğitmenler — Rota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="module.css">
+  <link rel="stylesheet" href="ui-actions.css">
+  <link rel="stylesheet" href="egitmenler.css">
+  <script src="page-shell.js" defer></script>
+  <script src="page-content-common.js" defer></script>
+  <script src="egitmenler.js" defer></script>
+  <script src="page-content.js" defer></script>
+  <script src="ui-actions.js" defer></script>
+</head>
+<body data-page="egitmenler">
+  <template id="pageContentTemplate">
+<section class="stat-grid">
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Toplam eğitmen</span>
+    <span class="stat-icon icon-blue">♧</span>
+    </div>
+    <div class="stat-value">14</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">2 yeni</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Bugün görevde</span>
+    <span class="stat-icon icon-green">✓</span>
+    </div>
+    <div class="stat-value">12</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">Aktif</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Bu ay verilen ders</span>
+    <span class="stat-icon icon-peach">▦</span>
+    </div>
+    <div class="stat-value">386</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 9,3%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Ortalama başarı</span>
+    <span class="stat-icon icon-yellow">↗</span>
+    </div>
+    <div class="stat-value">86,4%</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 2,1%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    </section>
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Eğitmen ekibi</h2>
+    <p>Uzmanlık alanı ve günlük uygunluk</p>
+    </div>
+    </div>
+    <div class="table-scroll">
+    <table>
+    <thead>
+    <tr>
+    <th>EĞİTMEN</th>
+    <th>UZMANLIK</th>
+    <th>BUGÜN</th>
+    <th>BU AY DERS</th>
+    <th>DURUM</th>
+    <th>
+    </th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-lilac">MY</div>
+    <div>
+    <strong>Mehmet Yılmaz</strong>
+    <small>B sınıfı · 5 yıl deneyim</small>
+    </div>
+    </div>
+    </td>
+    <td>B · Manuel</td>
+    <td>09:00–17:00</td>
+    <td>42</td>
+    <td>
+    <span class="status status-active">Görevde</span>
+    </td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-sky">SK</div>
+    <div>
+    <strong>Selin Kaya</strong>
+    <small>B sınıfı · 3 yıl deneyim</small>
+    </div>
+    </div>
+    </td>
+    <td>B · Otomatik</td>
+    <td>10:00–18:00</td>
+    <td>36</td>
+    <td>
+    <span class="status status-active">Görevde</span>
+    </td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-sand">BŞ</div>
+    <div>
+    <strong>Burak Şen</strong>
+    <small>A2, A sınıfı · 7 yıl</small>
+    </div>
+    </div>
+    </td>
+    <td>A2 · A</td>
+    <td>İzinli</td>
+    <td>31</td>
+    <td>
+    <span class="status status-pending">İzinli</span>
+    </td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-rose">NA</div>
+    <div>
+    <strong>Nihan Arı</strong>
+    <small>B sınıfı · 4 yıl</small>
+    </div>
+    </div>
+    </td>
+    <td>B · Manuel</td>
+    <td>09:00–17:00</td>
+    <td>28</td>
+    <td>
+    <span class="status status-active">Görevde</span>
+    </td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    </tbody>
+    </table>
+    </div>
+    </article>
+  </template>
+</body>
+</html>

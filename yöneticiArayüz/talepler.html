@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Randevu Talepleri — Rota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="module.css">
+  <link rel="stylesheet" href="ui-actions.css">
+  <link rel="stylesheet" href="talepler.css">
+  <script src="page-shell.js" defer></script>
+  <script src="page-content-common.js" defer></script>
+  <script src="talepler.js" defer></script>
+  <script src="page-content.js" defer></script>
+  <script src="ui-actions.js" defer></script>
+</head>
+<body data-page="talepler">
+  <template id="pageContentTemplate">
+<section class="stat-grid">
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Yeni talepler</span>
+    <span class="stat-icon icon-yellow">◷</span>
+    </div>
+    <div class="stat-value">8</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">Bugün 3 yeni</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Onaylanan</span>
+    <span class="stat-icon icon-green">✓</span>
+    </div>
+    <div class="stat-value">24</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">Bu hafta</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Yanıt bekleyen</span>
+    <span class="stat-icon icon-peach">!</span>
+    </div>
+    <div class="stat-value">5</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">12 saati geçti</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    </section>
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Bekleyen randevu talepleri</h2>
+    <p>Uygunluk kontrolü sonrası kursiyere yanıt verin</p>
+    </div>
+    </div>
+    <div class="request-list">
+    <div class="request-row">
+    <div class="person-cell">
+    <div class="avatar avatar-lilac">AD</div>
+    <div>
+    <strong>Ayşe Demir</strong>
+    <small>B sınıfı · Direksiyon dersi</small>
+    </div>
+    </div>
+    <div>
+  <small>TALEP EDİLEN ZAMAN</small>
+  <strong>6 Kasım, Cuma · 10:00</strong>
+  </div>
+  <div>
+  <small>EĞİTMEN</small>
+  <strong>Mehmet Yılmaz</strong>
+  </div>
+  <span class="status status-pending">Uygunluk kontrolü</span>
+  <button class="button button-primary request-approve">Onayla</button>
+  <button class="button button-secondary request-reject">Reddet</button>
+  </div>
+    <div class="request-row">
+    <div class="person-cell">
+    <div class="avatar avatar-sand">KY</div>
+    <div>
+    <strong>Kerem Yıldız</strong>
+    <small>B sınıfı · Direksiyon dersi</small>
+    </div>
+    </div>
+    <div>
+  <small>TALEP EDİLEN ZAMAN</small>
+  <strong>6 Kasım, Cuma · 13:30</strong>
+  </div>
+  <div>
+  <small>EĞİTMEN</small>
+  <strong>Selin Kaya</strong>
+  </div>
+  <span class="status status-pending">Uygunluk kontrolü</span>
+  <button class="button button-primary request-approve">Onayla</button>
+  <button class="button button-secondary request-reject">Reddet</button>
+  </div>
+    <div class="request-row">
+    <div class="person-cell">
+    <div class="avatar avatar-sky">SA</div>
+    <div>
+    <strong>Selin Aksoy</strong>
+    <small>A2 sınıfı · Direksiyon dersi</small>
+    </div>
+    </div>
+    <div>
+  <small>TALEP EDİLEN ZAMAN</small>
+  <strong>7 Kasım, Cumartesi · 09:00</strong>
+  </div>
+  <div>
+  <small>EĞİTMEN</small>
+  <strong>Burak Şen</strong>
+  </div>
+  <span class="status status-pending">Uygunluk kontrolü</span>
+  <button class="button button-primary request-approve">Onayla</button>
+  <button class="button button-secondary request-reject">Reddet</button>
+  </div>
+    </div>
+    </article>
+    <div class="note-card">Ders atama kuralı: aynı zaman aralığında eğitmen ve araç uygunluğu birlikte kontrol edilir.</div>
+  </template>
+</body>
+</html>

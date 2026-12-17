@@ -1,0 +1,3 @@
+window.pageFormFields = {
+  index: []
+};

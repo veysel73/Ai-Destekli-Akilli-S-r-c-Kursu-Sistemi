@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Araçlar — Rota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="module.css">
+  <link rel="stylesheet" href="ui-actions.css">
+  <link rel="stylesheet" href="araclar.css">
+  <script src="page-shell.js" defer></script>
+  <script src="page-content-common.js" defer></script>
+  <script src="araclar.js" defer></script>
+  <script src="page-content.js" defer></script>
+  <script src="ui-actions.js" defer></script>
+</head>
+<body data-page="araclar">
+  <template id="pageContentTemplate">
+<section class="stat-grid">
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Toplam araç</span>
+    <span class="stat-icon icon-blue">▱</span>
+    </div>
+    <div class="stat-value">16</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">Kurs filosu</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Kullanımda</span>
+    <span class="stat-icon icon-green">✓</span>
+    </div>
+    <div class="stat-value">12</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">Aktif</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Bakım yaklaşıyor</span>
+    <span class="stat-icon icon-yellow">⚙</span>
+    </div>
+    <div class="stat-value">2</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">30 gün içinde</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Kullanım dışı</span>
+    <span class="stat-icon icon-peach">!</span>
+    </div>
+    <div class="stat-value">1</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">İşlem gerekli</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    </section>
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Araç filosu</h2>
+    <p>Araçların durumu, bakımı ve belge tarihleri</p>
+    </div>
+    </div>
+    <div class="table-scroll">
+    <table>
+    <thead>
+    <tr>
+    <th>ARAÇ</th>
+    <th>PLAKA</th>
+    <th>DURUM</th>
+    <th>SON BAKIM</th>
+    <th>SONRAKİ BAKIM</th>
+    <th>ATANAN EĞİTMEN</th>
+    <th>
+    </th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-lilac">🚘</div>
+    <div>
+    <strong>Renault Clio</strong>
+    <small>2023 · Manuel</small>
+    </div>
+    </div>
+    </td>
+    <td>34 ABC 123</td>
+    <td>
+    <span class="status status-active">Aktif</span>
+    </td>
+    <td>14 Eyl 2026</td>
+    <td>14 Ara 2026</td>
+    <td>Mehmet Yılmaz</td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-sand">🚘</div>
+    <div>
+    <strong>Fiat Egea</strong>
+    <small>2022 · Manuel</small>
+    </div>
+    </div>
+    </td>
+    <td>34 RTA 08</td>
+    <td>
+    <span class="status status-active">Aktif</span>
+    </td>
+    <td>22 Eki 2026</td>
+    <td>22 Oca 2027</td>
+    <td>Selin Kaya</td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-sky">🏍</div>
+    <div>
+    <strong>Honda CB 250</strong>
+    <small>2024 · A2</small>
+    </div>
+    </div>
+    </td>
+    <td>34 MNR 42</td>
+    <td>
+    <span class="status status-pending">Bakım yaklaşıyor</span>
+    </td>
+    <td>02 Ağu 2026</td>
+    <td>08 Kas 2026</td>
+    <td>Burak Şen</td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    <tr>
+    <td>
+    <div class="person-cell">
+    <div class="avatar avatar-rose">🚘</div>
+    <div>
+    <strong>Toyota Yaris</strong>
+    <small>2021 · Otomatik</small>
+    </div>
+    </div>
+    </td>
+    <td>34 KRS 16</td>
+    <td>
+    <span class="status status-pending">Bakımda</span>
+    </td>
+    <td>18 Eki 2026</td>
+    <td>—</td>
+    <td>Atama yok</td>
+    <td>
+    <button class="row-more">···</button>
+    </td>
+    </tr>
+    </tbody>
+    </table>
+    </div>
+    </article>
+  </template>
+</body>
+</html>

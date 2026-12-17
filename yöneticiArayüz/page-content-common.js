@@ -1,0 +1,4 @@
+const person=(initial,name,sub,color='avatar-lilac')=>`<div class="person-cell"><div class="avatar ${color}">${initial}</div><div><strong>${name}</strong><small>${sub}</small></div></div>`;
+const table=(headers,rows)=>`<div class="table-scroll"><table><thead><tr>${headers.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const stat=(label,value,icon,color,trend)=>`<article class="stat-card"><div class="stat-top"><span class="stat-label">${label}</span><span class="stat-icon ${color}">${icon}</span></div><div class="stat-value">${value}</div><div class="stat-bottom"><span class="trend trend-up">${trend}</span><span class="trend-context">geçen aya göre</span></div></article>`;
+const panel=(title,sub,body,action='')=>`<article class="panel"><div class="panel-heading"><div><h2>${title}</h2><p>${sub}</p></div>${action}</div>${body}</article>`;

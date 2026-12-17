@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f4">
+  <title>Genel Bakış — Rota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="module.css">
+  <link rel="stylesheet" href="ui-actions.css">
+  <link rel="stylesheet" href="index.css">
+  <script src="page-shell.js" defer></script>
+  <script src="page-content-common.js" defer></script>
+  <script src="index.js" defer></script>
+  <script src="page-content.js" defer></script>
+  <script src="ui-actions.js" defer></script>
+</head>
+<body data-page="dashboard">
+  <template id="pageContentTemplate">
+<section class="stat-grid dashboard-stats">
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Toplam kursiyer</span>
+    <span class="stat-icon icon-blue">♙</span>
+    </div>
+    <div class="stat-value">248</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 12,8%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Aktif kursiyer</span>
+    <span class="stat-icon icon-green">✓</span>
+    </div>
+    <div class="stat-value">186</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">75% toplam</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Yeni kayıtlar</span>
+    <span class="stat-icon icon-peach">＋</span>
+    </div>
+    <div class="stat-value">24</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">Bu ay</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Toplam eğitmen</span>
+    <span class="stat-icon icon-blue">♧</span>
+    </div>
+    <div class="stat-value">14</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">2 yeni</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Aktif eğitmen</span>
+    <span class="stat-icon icon-green">●</span>
+    </div>
+    <div class="stat-value">12</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">2 izinli</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Toplam araç</span>
+    <span class="stat-icon icon-blue">▱</span>
+    </div>
+    <div class="stat-value">16</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">Kurs filosu</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Bakımda olan araç</span>
+    <span class="stat-icon icon-yellow">⚙</span>
+    </div>
+    <div class="stat-value">1</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">1 yaklaşan</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Günlük gelir</span>
+    <span class="stat-icon icon-green">↗</span>
+    </div>
+    <div class="stat-value">₺18.450</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">Bugün</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Haftalık gelir</span>
+    <span class="stat-icon icon-green">↗</span>
+    </div>
+    <div class="stat-value">₺96.200</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 6,2%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Aylık gelir</span>
+    <span class="stat-icon icon-green">₺</span>
+    </div>
+    <div class="stat-value">₺428.600</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 11,4%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Günlük gider</span>
+    <span class="stat-icon icon-peach">↘</span>
+    </div>
+    <div class="stat-value">₺4.280</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">Bugün</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Haftalık gider</span>
+    <span class="stat-icon icon-peach">↘</span>
+    </div>
+    <div class="stat-value">₺32.800</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 2,1%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Aylık gider</span>
+    <span class="stat-icon icon-peach">↘</span>
+    </div>
+    <div class="stat-value">₺182.400</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">Bu ay</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Net kâr</span>
+    <span class="stat-icon icon-blue">₺</span>
+    </div>
+    <div class="stat-value">₺246.200</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">↗ 16,8%</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Tahsil edilecek</span>
+    <span class="stat-icon icon-yellow">◷</span>
+    </div>
+    <div class="stat-value">₺46.800</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">18 kursiyer</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    <article class="stat-card">
+    <div class="stat-top">
+    <span class="stat-label">Gecikmiş taksit</span>
+    <span class="stat-icon icon-peach">!</span>
+    </div>
+    <div class="stat-value">8</div>
+    <div class="stat-bottom">
+    <span class="trend trend-up">₺12.400</span>
+    <span class="trend-context">geçen aya göre</span>
+    </div>
+    </article>
+    </section>
+  <section class="dashboard-grid">
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Gelir ve gider</h2>
+    <p>Aylık finansal görünüm · Son 6 ay</p>
+    </div>
+    </div>
+    <div class="chart-summary">
+  <strong>₺1.284.500</strong>
+  <span class="trend trend-up">↗ 14,6%</span>
+  <small>önceki döneme göre</small>
+  </div>
+  <div class="chart-wrap">
+  <div class="y-labels">
+  <span>₺400k</span>
+  <span>₺300k</span>
+  <span>₺200k</span>
+  <span>₺100k</span>
+  <span>₺0</span>
+  </div>
+  <div class="chart-area">
+  <div class="grid-lines">
+  <i>
+  </i>
+  <i>
+  </i>
+  <i>
+  </i>
+  <i>
+  </i>
+  <i>
+  </i>
+  </div>
+  <svg class="line-chart" viewBox="0 0 700 190" preserveAspectRatio="none">
+  <path class="area-path" d="M0 135 C45 130 58 106 116 114 S183 135 233 95 S300 105 350 72 S414 83 466 54 S525 75 583 42 S645 52 700 20 L700 190 L0 190Z"/>
+  <path class="line-revenue" d="M0 135 C45 130 58 106 116 114 S183 135 233 95 S300 105 350 72 S414 83 466 54 S525 75 583 42 S645 52 700 20"/>
+  <path class="line-expense" d="M0 164 C50 157 69 149 116 151 S182 141 233 145 S301 126 350 137 S420 116 466 125 S530 105 583 112 S650 94 700 101"/>
+  </svg>
+  <div class="x-labels">
+  <span>Haz</span>
+  <span>Tem</span>
+  <span>Ağu</span>
+  <span>Eyl</span>
+  <span>Eki</span>
+  <span>Kas</span>
+  </div>
+  </div>
+  </div>
+    </article>
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Kursiyer kayıtları</h2>
+    <p>Son 6 ay · 24 yeni kayıt</p>
+    </div>
+    </div>
+    <div class="bar-chart">
+    <div>
+  <i style="--h:38%">
+  </i>
+  <span>Haz</span>
+  </div>
+    <div>
+  <i style="--h:55%">
+  </i>
+  <span>Tem</span>
+  </div>
+    <div>
+  <i style="--h:43%">
+  </i>
+  <span>Ağu</span>
+  </div>
+    <div>
+  <i style="--h:68%">
+  </i>
+  <span>Eyl</span>
+  </div>
+    <div>
+  <i style="--h:55%">
+  </i>
+  <span>Eki</span>
+  </div>
+    <div>
+  <i style="--h:82%">
+  </i>
+  <span>Kas</span>
+  </div>
+    </div>
+    </article>
+    </section>
+  <section class="dashboard-grid dashboard-four">
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Ehliyet sınıfları</h2>
+    <p>Aktif kursiyer dağılımı</p>
+    </div>
+    </div>
+    <div class="donut-wrap">
+  <div class="donut">
+  <strong>186<small>kursiyer</small>
+  </strong>
+  </div>
+  <div class="donut-legend">
+  <span>
+  <i class="dl-a">
+  </i>B sınıfı <b>112 · %60</b>
+  </span>
+  <span>
+  <i class="dl-b">
+  </i>A / A2 <b>46 · %25</b>
+  </span>
+  <span>
+  <i class="dl-c">
+  </i>Diğer <b>28 · %15</b>
+  </span>
+  </div>
+  </div>
+    </article>
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Eğitim başarı oranı</h2>
+    <p>Son dönem sınav sonuçları</p>
+    </div>
+    </div>
+    <div class="success-ring">
+  <div>
+  <strong>%86</strong>
+  <small>başarı oranı</small>
+  </div>
+  <div class="success-copy">
+  <b>Teorik sınav</b>
+  <span>%91 başarılı</span>
+  <b>Direksiyon sınavı</b>
+  <span>%82 başarılı</span>
+  </div>
+  </div>
+    </article>
+    </section>
+  <section class="dashboard-grid lower-grid">
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Bugünkü direksiyon dersleri</h2>
+    <p>5 Kasım, Perşembe</p>
+    </div>
+    </div>
+    <div class="schedule-list">
+    <div class="schedule-row">
+  <time>09:00</time>
+  <div class="schedule-line line-teal">
+  </div>
+  <div class="lesson-info">
+  <strong>Ayşe Demir</strong>
+  <span>Mehmet Yılmaz · B</span>
+  </div>
+  <span class="lesson-car">34 ABC 123</span>
+  </div>
+    <div class="schedule-row">
+  <time>10:30</time>
+  <div class="schedule-line line-orange">
+  </div>
+  <div class="lesson-info">
+  <strong>Can Özdemir</strong>
+  <span>Selin Kaya · B</span>
+  </div>
+  <span class="lesson-car">34 RTA 08</span>
+  </div>
+    <div class="schedule-row">
+  <time>13:00</time>
+  <div class="schedule-line line-blue">
+  </div>
+  <div class="lesson-info">
+  <strong>Zeynep Arslan</strong>
+  <span>Burak Şen · A2</span>
+  </div>
+  <span class="lesson-car">34 MNR 42</span>
+  </div>
+    </div>
+    </article>
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Yaklaşan sınavlar</h2>
+    <p>Önümüzdeki 7 gün</p>
+    </div>
+    </div>
+    <div class="exam-list">
+    <div class="exam-row">
+  <div class="exam-date">
+  <strong>08</strong>
+  <span>KAS</span>
+  </div>
+  <div class="exam-copy">
+  <strong>Direksiyon sınavı</strong>
+  <span>5 kursiyer · B</span>
+  </div>
+  </div>
+    <div class="exam-row">
+  <div class="exam-date">
+  <strong>10</strong>
+  <span>KAS</span>
+  </div>
+  <div class="exam-copy">
+  <strong>Teorik sınav</strong>
+  <span>12 kursiyer · E-sınav</span>
+  </div>
+  </div>
+    <div class="exam-row">
+  <div class="exam-date">
+  <strong>12</strong>
+  <span>KAS</span>
+  </div>
+  <div class="exam-copy">
+  <strong>Direksiyon sınavı</strong>
+  <span>3 kursiyer · A2</span>
+  </div>
+  </div>
+    </div>
+    </article>
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Gecikmiş ödemeler</h2>
+    <p>Takip edilmesi gereken 8 taksit</p>
+    </div>
+    </div>
+    <div class="mini-alert">
+  <strong>₺12.400</strong>
+  <span>gecikmiş toplam</span>
+  <button class="text-link" data-go="finans">Ödemeleri görüntüle →</button>
+  </div>
+    </article>
+    <article class="panel">
+    <div class="panel-heading">
+    <div>
+    <h2>Yaklaşan araç bakımları</h2>
+    <p>Önümüzdeki 30 gün</p>
+    </div>
+    </div>
+    <div class="mini-alert">
+  <strong>34 MNR 42</strong>
+  <span>Honda CB 250 · bakım 8 Kasım</span>
+  <button class="text-link" data-go="araclar">Araç detayları →</button>
+  </div>
+    </article>
+    </section>
+  </template>
+</body>
+</html>
